@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gerardo Dos Ramos</title>
-<meta name="description" content="Gerardo Dos Ramos, Data Science Manager y candidato a doctor en Ciencia de Datos. Business intelligence, visualización de datos y geometric deep learning.">
+<meta name="description" content="Gerardo Dos Ramos, Data Science &amp; Analytics Leader. Ayudo a las empresas a tomar mejores decisiones con sus datos.">
 <link rel="canonical" href="https://gerardodosramos.com/">
 <link href="https://fonts.googleapis.com/css2?family=Libertinus+Sans&family=Libertinus+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
@@ -16,7 +16,7 @@ body{margin:0;background:#fff;color:var(--tinta);
 a{color:var(--acento);text-underline-offset:3px;text-decoration-thickness:1px}
 a:focus-visible{outline:2px solid var(--acento);outline-offset:4px}
 h1,h2,h3{font-weight:400;line-height:1.12;margin:0}
-h1{font-size:clamp(40px,6.4vw,64px);letter-spacing:-.01em}
+h1{font-size:36px}
 h2{font-size:34px}
 h3{font-size:30px;line-height:1.2;margin-bottom:12px}
 p{margin:0 0 14px}
@@ -35,12 +35,15 @@ p{margin:0 0 14px}
 body:has(section:target:not(#inicio)) .avila{height:clamp(110px,11vw,170px)}
 
 main{padding-block:56px 96px}
-.presentacion{display:grid;grid-template-columns:1fr 210px;gap:56px;align-items:center}
-.cargo{font-size:25px;line-height:1.4;margin:0}
+.presentacion{display:grid;grid-template-columns:1fr 230px;gap:56px;align-items:center}
+.cargo{color:var(--gris);margin:6px 0 0}
+.lema{font-size:clamp(34px,5.2vw,54px);line-height:1.1;letter-spacing:-.01em;color:var(--acento);
+  margin:0;text-wrap:balance}
+.lema::after{content:"";display:block;width:52px;height:2px;background:var(--acento);margin:26px 0 24px}
 .texto{max-width:33em}
 .retrato{position:relative;overflow:hidden;aspect-ratio:1;border-radius:50%;background:var(--linea)}
 .retrato img{position:absolute;width:157%;max-width:none;height:auto;left:-42.8%;top:-6.6%}
-.perfiles{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:56px}
+.perfiles{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:64px}
 .bloque{margin-top:56px}
 .destacado{background:#eff2f6;padding:32px 36px}
 .destacado p:last-child{margin-bottom:0;max-width:36em}
@@ -96,9 +99,9 @@ body:has(#experiencia:target) .menu a[href="#experiencia"]{color:var(--acento);b
   <section id="inicio">
     <div class="presentacion">
       <div>
-        <h1 class="filete">Gerardo Dos Ramos</h1>
-        <p class="cargo"><span lang="en">Data Science Manager</span><br>
-        Candidato a doctor en Ciencia de Datos</p>
+        <p class="lema">Las empresas ya tienen los datos. Yo las ayudo a decidir con ellos.</p>
+        <h1>Gerardo Dos Ramos</h1>
+        <p class="cargo" lang="en">Data Science &amp; Analytics Leader</p>
       </div>
       <div class="retrato"><img src="assets/perfil.jpg" alt="Gerardo Dos Ramos"></div>
     </div>
@@ -106,7 +109,7 @@ body:has(#experiencia:target) .menu a[href="#experiencia"]{color:var(--acento);b
     <div class="perfiles">
       <div>
         <p class="etiqueta">Industria</p>
-        <p>Creo soluciones de business intelligence, visualización de datos y data science para empresas líderes en Latinoamérica.</p>
+        <p>Soy partner de empresas líderes en Latinoamérica. Creo soluciones de data science e inteligencia de negocios a la medida de cada decisión.</p>
       </div>
       <div>
         <p class="etiqueta">Academia</p>
@@ -203,18 +206,33 @@ body:has(#experiencia:target) .menu a[href="#experiencia"]{color:var(--acento);b
   <!-- ==================== EXPERIENCIA ==================== -->
   <section id="experiencia">
     <h2 class="filete">Experiencia</h2>
-    <div class="fila">
-      <p class="gris">2021 a hoy</p>
-      <div>
-        <p><span lang="en">Data Science Manager</span>, XP</p>
-        <p class="gris">Estrategia de datos, business intelligence, modelos predictivos y automatización con IA para marcas líderes de retail, consumo masivo, farmacia y food service.</p>
-      </div>
+    <div class="texto">
+      <p>Soy partner de mis clientes. Buscamos juntos la mejor decisión posible con base en datos, y creo la solución que hace falta para tomarla.</p>
     </div>
-    <div class="fila">
-      <p class="gris">2016 a 2021</p>
-      <div>
-        <p>Profesor investigador, Universidad Central de Venezuela</p>
-        <p class="gris">Investigación de operaciones: optimización, modelos estocásticos y programación matemática.</p>
+
+    <div class="bloque">
+      <p class="etiqueta">Qué resuelvo</p>
+      <div class="fila"><p class="gris">Anticipar</p><p>Modelos que pronostican la demanda y ayudan a asignar mejor los recursos.</p></div>
+      <div class="fila"><p class="gris">Medir</p><p>Indicadores y estudios estadísticos que muestran qué funciona y qué no.</p></div>
+      <div class="fila"><p class="gris">Visualizar</p><p>Inteligencia de negocios que cada equipo entiende y usa para actuar.</p></div>
+      <div class="fila"><p class="gris">Automatizar</p><p>Inteligencia artificial que elimina el trabajo manual y libera tiempo para pensar.</p></div>
+    </div>
+
+    <div class="bloque">
+      <p class="etiqueta">Trayectoria</p>
+      <div class="fila">
+        <p class="gris">2021 a hoy</p>
+        <div>
+          <p><span lang="en">Data Science Manager</span>, XP</p>
+          <p class="gris">Soluciones para marcas líderes de retail, consumo masivo, farmacia y food service.</p>
+        </div>
+      </div>
+      <div class="fila">
+        <p class="gris">2016 a 2021</p>
+        <div>
+          <p>Profesor investigador, Universidad Central de Venezuela</p>
+          <p class="gris">Optimización, modelos estocásticos y programación matemática.</p>
+        </div>
       </div>
     </div>
     <p style="margin-top:32px"><a href="https://www.linkedin.com/in/gerardo2ramos/" target="_blank" rel="noopener">Ver resultados y trayectoria en LinkedIn</a></p>
