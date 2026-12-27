@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Docencia | Gerardo Dos Ramos</title>
+<meta name="description" content="Asignaturas y material de clases de Gerardo Dos Ramos, en pregrado y postgrado.">
+<link rel="canonical" href="https://gerardodosramos.com/docencia.html">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Source+Serif+4&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#eef0f3;color:#17172e;font:19px/1.6 "Source Serif 4",Georgia,serif}
+.franja{display:block;width:100%;height:200px;background:#17172e}
+main{width:min(760px,100% - 48px);margin:0 auto 80px}
+.foto{display:block;position:relative;width:136px;height:136px;margin-top:-68px;border-radius:50%;
+  border:5px solid #eef0f3;object-fit:cover;object-position:50% 14%}
+h1,h2,h3,nav,summary{font-family:"Space Grotesk",system-ui,sans-serif}
+h1{margin:22px 0 8px;font-size:clamp(36px,7vw,54px);line-height:1.05;font-weight:600;letter-spacing:-.03em}
+h2{margin:48px 0 12px;font-size:26px;line-height:1.2;font-weight:600}
+h3{margin:22px 0 6px;font-size:17px;font-weight:600}
+p{margin:0 0 12px}
+a{color:#3d3b96;text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:3px solid #a8660d;outline-offset:4px}
+nav{display:flex;flex-wrap:wrap;gap:6px 26px;margin:36px 0 40px;padding-bottom:14px;
+  border-bottom:2px solid #17172e;font-size:17px;font-weight:500}
+nav a{color:#17172e;text-decoration:none;padding:4px 0}
+nav a:hover{color:#a8660d;text-decoration:underline}
+nav a[aria-current]{color:#a8660d;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:7px}
+details{border-bottom:1px solid #c3c7cf}
+summary{display:flex;justify-content:space-between;gap:20px;padding:14px 0;cursor:pointer;
+  list-style:none;font-size:19px;font-weight:500;line-height:1.3}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:#a8660d;font-size:24px;line-height:1}
+details[open] summary::after{content:"\2212"}
+summary:hover{color:#a8660d}
+.curso{padding:2px 0 26px}
+.curso ul{margin:0;padding:0;list-style:none;font-size:18px}
+.curso li{margin-bottom:7px;line-height:1.4}
+@media(max-width:600px){.franja{height:140px}}
+</style>
+</head>
+<body>
+
+<svg class="franja" viewBox="0 0 1200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <path fill="none" stroke="#6d6d8c" stroke-width="2" d="M60 55L180 130L290 45L410 120L520 50L620 145L720 60L830 135L930 45L1030 125L1140 55M60 55L290 45L520 50L720 60L930 45L1140 55M180 130L410 120L620 145L830 135L1030 125"/>
+  <g fill="#e0a03a"><circle cx="60" cy="55" r="11"/><circle cx="410" cy="120" r="11"/><circle cx="720" cy="60" r="11"/><circle cx="1030" cy="125" r="11"/></g>
+  <g fill="#9a98e8"><circle cx="180" cy="130" r="11"/><circle cx="520" cy="50" r="11"/><circle cx="830" cy="135" r="11"/><circle cx="1140" cy="55" r="11"/></g>
+  <g fill="#eef0f3"><circle cx="290" cy="45" r="11"/><circle cx="620" cy="145" r="11"/><circle cx="930" cy="45" r="11"/></g>
+</svg>
+
+<main>
+  <img class="foto" src="assets/gerardo.jpg" alt="Gerardo Dos Ramos">
+  <h1>Docencia</h1>
+  <p>Material de mis asignaturas. Haz clic en una para ver su contenido.<br>
+  <a href="https://www.youtube.com/channel/UCqq2qB6TQYHB_TaQrDI-dqQ">Canal de video-clases</a></p>
+
+  <nav aria-label="Principal">
+    <a href="index.html#investigacion">Investigación</a>
+    <a href="index.html#tesis">Tesis</a>
+    <a href="index.html#conferencias">Conferencias</a>
+    <a href="index.html#articulos">Artículos</a>
+    <a href="docencia.html" aria-current="page">Docencia</a>
+    <a href="https://www.linkedin.com/in/gerardo2ramos/" target="_blank" rel="noopener">Experiencia</a>
+  </nav>
+
+  <div id="lista"></div>
+
+  <h2>Evaluaciones resueltas</h2>
+  <p>Disponibles a solicitud. <a href="mailto:2ramosmanuel@gmail.com?subject=Solicitud%20de%20material&body=Nombre%3A%0AInstituci%C3%B3n%3A%0AAsignatura%3A">Escríbeme</a> indicando tu nombre, institución y asignatura.</p>
+</main>
+
+<!-- =====================================================
+CONTENIDO. Para agregar un archivo, escribe una línea así:
+Nombre del archivo | código de Drive (o dirección completa)
+"== " es un nivel, "= " una asignatura y "# " un grupo.
+====================================================== -->
+<script type="text/plain" id="contenido">
+== Pregrado
+
+= Cálculo 1
+desc: Fundamentos del cálculo diferencial y su uso para modelar y resolver problemas de ingeniería.
+temas: Números reales y geometría analítica; Funciones reales; Límites y continuidad; La derivada; Aplicaciones de la derivada
+# Clases
+Tema 1: Inecuaciones y geometría analítica | 1emU6m54RR8YwNNy_iN_4wg-DLqpIUGwB
+Tema 2: Funciones reales de variable real | 14nX0zCm4Cw1CptMyQdtZLkgEdLxLTvqY
+Tema 3: Límites y continuidad | 1dMnfkcEdgXlkDqe8chX4KYwG7jxD_hEO
+Tema 4: Derivadas | 1V5tSeJeUf46qDY3jqhXsFm6j88xi4f9d
+Tema 5: Aplicaciones de la derivada | 1JvSRhPYbwIrMFuBXLDmtEPxRYOyijgQK
+# Problemarios
+Tema 1: Inecuaciones y geometría analítica | 1rhHrv_LBvsulOsix_DnIUMqsiHQyCX1a
+Tema 2: Funciones reales de variable real | 14gx0v0wmxcAokPqZ2X4UwqaH8kSpPmme
+Tema 3: Límites y continuidad | 1y-1YNN0SRkASNoJtRDO9VDuM8aZImj4P
+Tema 4: Derivadas | 14c9hdIcGPrQJRq2Uhhu-my-yxbf5elo1
+Tema 5: Aplicaciones de la derivada | 1ENzoNZgbHkxmBxK6WXMsRixAEzsLVPwK
+
+= Cálculo 2
+desc: Cálculo integral, series numéricas y series de potencias, con aplicaciones en ingeniería.
+temas: Integral indefinida; Integral definida; Integrales impropias; Aplicaciones de la integral; Series y sucesiones
+# Material
+Taller 1: Integrales impropias | 1WSAHXAljyUJJJPRSKPu4wlxi63cBya9T
+
+= Cálculo vectorial
+desc: Integrales de línea y de superficie, y los teoremas de Green, Stokes y Gauss.
+temas: Integral de línea; Teorema de Green; Integral de superficie; Teoremas de Stokes y Gauss
+# Material
+Libro: Cálculo Vectorial STEP by STEP, Gerardo Dos Ramos | 1G-RdkOTg1QB3qBJrxbhMvqrELCIp0v6_
+Mapa mental | 1xG8jX_1k9O8fTEkgnYeGTcuw2Q4qExLV
+Guía 1: Integrales de línea y sus aplicaciones | 1bznT5KCPLklgcd1uns9_k59BowOr1XuT
+Guía 2: Integrales de superficie y sus aplicaciones | 1BG9qRGp-WNtGyYGvvJ7VdwoxH3xCOeD9
+
+= Álgebra lineal
+desc: Conceptos y métodos del álgebra lineal para resolver problemas de matemáticas e ingeniería.
+temas: Sistemas lineales, matrices y determinantes; Vectores en el plano y el espacio; Espacios vectoriales; Transformaciones lineales; Autovalores y autovectores
+video: PLjgAHWaYzRO9bb1MjnskFqOpmjni26WJI
+# Tema 1
+Clase 1: Álgebra de matrices | 1FPgZ2b2fa0qVPjZY0r55CCjUQ9bHGHLk
+Clase 2: Álgebra de matrices | 13ef6KEs5qEv5YhdaNi3NadAVQVl4U3Fa
+Clase 3: Álgebra de matrices | 1MXhWcLkCfCwHO39faIaE1B15IzyLUnh-
+Clase 4: Álgebra de matrices | 1s-_QD8y8kFI7YVtYpkH7TRp9FfUUmIr0
+Clase 5: Álgebra de matrices | 14HfSJpelxNDgQvsHYuvVNFtpzagyn4lu
+Clase 6: Sistemas de ecuaciones lineales | 1qwzo2eOastjr62uMdRU05FGvroQtIs6b
+Clase 7: Sistemas homogéneos y regla de Cramer | 1ltMhcdtI2CZEfbAugV9_jB12she1iM4l
+Clase 8: Aplicación de los sistemas lineales | 1eykV2P22FTYiFNerdwNAw8ReYh4IZUJH
+# Temas 2 y 3
+Vectores en R2 | 1GElY7Tvl93KG-VOTSDvDaMEniqHt9Gcc
+Vectores en R3 | 1toVZiIHpBvRXdmHSz3rOk7X2bv88l53s
+Rectas y planos | 1XfUAH3NTzK5YPDGqL6OIhYUWMms38PvU
+Distancias en R3 | 1FZnCKLd3xn9iOIsUN6C2szVdUcm7_Q7m
+Espacios y subespacios vectoriales | 15Eth1ex_EfsCwBYoernxeReyh_f3nE3a
+
+= Ecuaciones diferenciales
+desc: Técnicas de solución y modelado de problemas de ingeniería con ecuaciones diferenciales.
+temas: Ecuaciones de primer orden; Ecuaciones lineales de orden superior; Ecuaciones diferenciales parciales; Transformada de Laplace
+# Libro
+Ecuaciones Diferenciales STEP by STEP, Gerardo Dos Ramos | 1bAdDrIF-xo7Se7odYu228C8YXFwfGuzI
+# Problemarios
+Tema 1: Ecuaciones de primer orden | 14xV3Y6Fd-zSWTZmZ0zbkt7jt6v600szG
+Tema 1: Ejercicios avanzados | 1KqpNMIyJFGkitmPBJvLq8qtAlxR02Jt3
+Tema 1: Solución del problemario | 1_rUwsofrsvdqvhGiM2Na3inuiNbVOHbc
+Tema 2: Ecuaciones de segundo orden | 1PQriWkJq2rAi68eTDRLuuNJyEaijhFXL
+Tema 2: Solución, ecuaciones de orden superior | 1eTvjrzWW1MzDcLvOCU6yfbRLT9MPElac
+Tema 3A: Series de Fourier y Sturm-Liouville | 1Eg2G51RDiPXhMjA5jmMgid2vW8PcqUAa
+Tema 3B: Calor y onda unidimensionales | 1q8aAs0Ka_nY-OhgQiuVmjNB_NQA78Svc
+Tema 3C: Ecuación de Laplace | 1sLXpC31NiwYqR9H34tu1hp0nMgoNSwUi
+Tema 4: Transformada de Laplace | 1GrG78J32Lyudyr2_heYvDlUzqriR7Nh4
+# Guías de trabajo
+Guía 1: Series de Fourier | 1VevUr9NkqOWMq4Ttqn7voIJsj6ePWMHf
+Guía 2: Problema de Sturm-Liouville | 1cC27LPRXolFTtyvFGHKA3XF92t-1A_NZ
+Guía 3: Ecuación de calor unidimensional | 14QaCIbv_YnC_gAz-F8Ud6D7dv-y14c3d
+Guía 4: Ecuación de onda unidimensional | 18sjj3nkoydrld6AMuZ5ARwSsrfSXSNse
+
+= Ecuaciones en derivadas parciales
+desc: Ecuaciones de calor, onda y Laplace, y sus aplicaciones en ingeniería química.
+temas: Espacios euclidianos; Introducción a las EDP; Series de Fourier; Sturm-Liouville; Separación de variables; Calor y onda bidimensionales; Laplace bidimensional; Fourier-Legendre; Fourier-Bessel
+video: PLjgAHWaYzRO9mzAbHZm3jZJQjTeOoY2WN
+# Material
+Plan de trabajo | 1v3LQrCgk2voTNYxmVJvxzl7Iw7vIkZ9U
+Presentación de la asignatura | 1eRNyC6DgsNH4i5afRZE6wTSDiyE-D254
+Ecuaciones diferenciales en derivadas parciales para ingenieros | 1mg59k9OLIv8Pqoa-dxvwsA0D52hrGouk
+
+= Introducción al análisis complejo
+desc: Teoría de funciones de variable compleja y sus aplicaciones en control y flujo de fluidos.
+temas: Números complejos; Funciones analíticas elementales; Transformaciones conformes; Integración compleja; Series, residuos y polos
+video: PLjgAHWaYzRO-5tUk8ILsVnKUroGZO4H5h
+# Tema 1
+Clase 1: Origen y generalidades de los números complejos | 1ysYK4GtNwKXlXRM9T-6vnMMLp352vBDZ
+Clase 2: Forma exponencial y polar, raíz y potencia | 12ijoUaiN5T9kKE38zwyWl6HXwoTGsqAZ
+Clase 3: Operaciones aritméticas y ejercicios | 1mNAQjFSJXb7kkkG3JqaDaLrQthhznsu1
+Clase 4: Números complejos en MATLAB | 1a61zrqsW4Fq9SouYZ257Oqf1_f3qWZE3
+# Tema 2
+Clase 1: Topología en el plano complejo | 1epSiE6QGDHzf55vKgBNtsLa1JlogQ11W
+Clase 2: Función de variable compleja y exponencial | 1ZvK5gnASxicjY2pgB-8xCyMF_CwfAcmm
+Clase 3: Funciones trigonométricas e hiperbólicas | 1Ze3FaozqjZNfddN-qpOIivSvIlC1-HWC
+Clase 4: Logaritmo complejo | 1tNt8ZeiW-19f3EFG0xMw5ypzdqEuyvYK
+Clase 5: Límites y continuidad | 1bU9tK-8LHO34C90GLIgJ_pP02eP7Vy0K
+Clase 6: Derivada y condiciones de Cauchy-Riemann | 1O0O4KrG9UG34wLrS2sCb_CFqmo6EUW4i
+Clase 7: Funciones analíticas, enteras y armónicas | 1KZlOAAw6ES4b-APinFj-qa13s_k77dRX
+# Temas 3 y 4
+Mapeos o transformaciones | 1ObljMKQ8GzvoD4bqWzee_XAt-XZWGXlY
+Integración, clase 1 | 1GI5mwzvZZUhO2e28aI8py0bEfv7rc2i1
+Integración, clase 2 | 1_p9g4r_67ONwmIWXwim6TfROIR0CPA8v
+Integración, clase 3 | 1N9lIJVf7MHxYZZsWVkgkYuD9r0a83-oO
+Integración, clase 4 | 10XjhUDhZJVe2fI6G24zXqnV8HuaJwRSq
+# Tema 5
+Sucesiones y series, clase 1 | 1UXgRDdXit_dXzfz8AGRH3-Znf4MS5dsM
+Sucesiones y series, clase 2 | 1_eq2YIXn_aL130j7R2k9usO8db_0oAz5
+Sucesiones y series, clase 3 | 1FD2PLGYX2XUyPbK1vQ_20g54BXNzWWIh
+Sucesiones y series, clase 4 | 1xYzb7hO5RpV-djwgUSgD4GGgylQ2rWJd
+Sucesiones y series, clase 5 | 1_KYqZg7rvaKQDxFhrVzxUtOtDXc6kN4t
+# Guías y talleres
+Guía 1: Números complejos | 1FYv8ndkkNL8OvTKBojbZQmabZU-El5QZ
+Guía 2: Funciones y transformaciones conformes | 1eQXUuFPCQlVF0lhaMA9LVMphTXLkzJJ6
+Guía 3: Integración y series | 1ssV5Lpa-I9RZwgIH0R05AzL8AwhtuaJe
+Taller 1: Introducción a los números complejos | 1Qfu-kn1-_vqWVU8YFv2xYr30rwSMCgW9
+Taller 2: Funciones analíticas | 1ylYBD_4TIscHLbUeZ1ga3dIgJdJ-h6BS
+Casos prácticos | 10H8Oa5Uc00r7nfZA2liP99i35ZMtu22y
+
+= Cálculo numérico
+desc: Construcción, convergencia y error de métodos numéricos, con implementación en MATLAB.
+temas: Teoría del error; Ecuaciones no lineales; Sistemas lineales; Interpolación polinomial; Diferenciación e integración numérica; Ecuaciones diferenciales ordinarias
+# Temas 0 a 2
+Preliminares | 1bGJNx5yaZ3JIxGLucl0t3HKPtJLfbSkF
+Fundamentos de la teoría de errores | 1Nj5nM_JxsBF8OOCoB62s0kKmkdIvpuxR
+Método de falsa posición | 1snKpq_lt0vU5Wwfda3E2vuonkxW7sBUP
+Método de Newton-Raphson | 1qVl87wi9__D-Zf2ytL6Dak5MKVJ7-8Nv
+Método de la secante | 1PUq4PGWYBpCVa6mly9R7JNr221HK-TL3
+# Tema 3
+Modelos triangulares | 1k_NzH8S9PxXOu5ZuGWXTinO4LAEzk9m3
+Factorizaciones LU | 1epcYLa9wVR_fXDtiPOiItkG31cMsYpyK
+Métodos iterativos para sistemas lineales | 1odY8cyPiQ2pweB-BqT28Xs0N65FaxAk-
+Métodos iterativos para sistemas no lineales | 1wuY2cSPlsTnVngDfsztHc2n06pzSGJaN
+# Tema 4
+Fundamentos de interpolación polinomial | 1lndoAgvF7wuwQ57l4Hy3SLxg6MgWrrzS
+Interpolación de Lagrange | 1IYwbmKyKgbtv9Cg7nJzELVNfIGk6bOED
+Interpolación de Newton | 1rG1b_-P-2NityY_YuTAVyfvwAx-kJuHy
+Mínimos cuadrados, caso discreto | 11Ok0s2YQrzGBeTstb1ARIAieOhHDORz2
+# Tema 5
+Fórmulas de Newton-Cotes | 1nGTbpkWjyEDRa6u-Ni3NdBUPy79Xb1I3
+Simpson simple y coeficientes indeterminados | 1KKs_AJiRYJV6fGrgMy50G1wiwaA2CoBh
+Fórmulas abiertas y cuadraturas compuestas | 1Tji_x8bz54oterV9N-PASWXPpftmndV_
+Estimación de la primera y segunda derivada | 1tcwSlyGi4ZJPm7fWANvpNMsMWfjtXauf
+Derivación vía interpolación polinomial | 1pZt8uPvUBPB--bmyCmzP6-qteVGb_GNU
+# Prácticas en MATLAB
+Práctica 1: Gráficas 2D | 10Jy0ETnEys_6WewlkqjqR8Zv1usG9I55
+Práctica 2: Bisección, instrucciones | 1JTMqNOr7ocZMbN1RksXT-jbkvfKhdawn
+biseccion.m | 1OkpyzwvzzxCUNrnkQHTnJSUgb7LbQNaG
+bisecgraf.m | 1jBwGrw8DFM8Dv-qMRXsyKbmdLE0nAHgj
+Práctica 3: Falsa posición, instrucciones | 1OYe6c1rwPSN4-735Yu9O1JvhgmsmDANn
+falsa.m | 13Briti77YHp6STPG7-wV8GYzJUHpHTVf
+falsi.m | 19BdAktUoPbvF9YOaBgIyiwAKyks1WGN0
+Práctica 4: Newton-Raphson, instrucciones | 1FYLfNluiO2dR_KGB3bqZWpsBtJAn5-TS
+newton.m | 1ziVW-FA_A3uEojK_MmdyThqff1kbTEQx
+newtongraf.m | 1fGtySE86e3CX2UaT7DX3d1vLLPqtroGh
+Práctica 5: Secante, instrucciones | 1huYEasQK44CZu_KwBwl3rJZ6EK9cDUGk
+secant.m | 15X9CPuNnj72wjuASlTEvgQ73joDuIA_n
+secante.m | 1rnZ15Bzf9uFb41yUKAQRoWLb5g5ZrhWQ
+Prácticas 6 y 7: Jacobi y Gauss-Seidel, instrucciones | 1PXWjD1SB_pQIJKzp7I_irKsFzY6OCidJ
+metodo.m | 1NudG5LXCOddglVKghFhlPIIGO9AdDbq8
+Práctica 9: Lagrange, instrucciones | 19JGvod0rQzhuyo_MeX1YcICzYucZPoU7
+lagran.m | 1_RLedT6Q4PnC26V9LHuvnEuZLc-n4Vig
+Práctica 10: Interpolación de Newton, instrucciones | 1T-8SZpXnXlu8xf7OENT5HmAW4uKs8t42
+newton_interpolation.m | 1ddyMplzEcHesSlZZN2nerd1Bw9xCxXDX
+Práctica 11: Mínimos cuadrados, instrucciones | 1X4CJYZ9HD_WVs7UZm7KWaYNScO7JHkyN
+polyfit.txt | 12EI8JKZPDRCEVk5UJCDYyRfR71gSH3JB
+Práctica 12: Integración numérica, instrucciones | 1uo-5qnSHnfZj3Z9BC6j29MPbQ_8YBFKK
+integracion.m | 1NyFS0pg1c4ywse4U_IvndiFJtPX7DE14
+Casos prácticos | 1J6JlQyGrOG719lJM_tKdcywJgqAMCAmM
+
+= Métodos numéricos para ingenieros químicos
+desc: Métodos numéricos aplicados a problemas científicos, con códigos en Python y MATLAB.
+temas: Ecuaciones trascendentes; Diferencias finitas; Ajuste de datos; Ecuaciones diferenciales ordinarias; Ecuaciones diferenciales parciales
+video: PLjgAHWaYzRO_xJdUmmVtvGv1jsFahPYaA
+# Lecturas
+1. Preliminares | 19XyPwGaAqvpu1i21sX70-q3NlnbjbQPH
+2. Ceros de funciones no lineales | 1hWzutyVJTnuSq64Wy3g5kTFJO7U_5TfP
+3. Método de bisección | 17F5dtLWaKC2X5egNe0NB0a3MhGfv8e0p
+4. Método de falsa posición | 1TbC5hIrc-zQcLsG-4R01PfE9sp2Uj_kR
+5. Método de Newton | 148v8FCELWYGX-_XVAMa4GLRnFL_nmscr
+6. Iteración de punto fijo | 1nmKBZAWCNs611q_d8n-rKZIDmeFkU_TM
+7. Newton para sistemas no lineales | 1Gqqbv24SZAhQ9ZxEmHd1rdNyWjtztnHR
+8. Interpolación polinomial | 1f2PTrZo_HsGiCP3N5sPq_ieY9_5ZC2Zz
+9. Diferenciación numérica | 1HzMACAl2CLMHBcv4ZBBKcsZXQ20MOUWo
+10. Integración numérica | 1Z5sQcF7qz9s53r1zVxpR3XoGq1GxhQq-
+11. Mínimos cuadrados y ajuste de curvas | 1ALC3443rulrVy25lnVcpR_X17FSLOUTa
+12. EDO: método de Euler | 1VqG1KZg38DE_giXoBxb2Rb-TAjwx4I8O
+13. EDO: método RK-4 | 1eQ-D27zzusjaIgogiap4h7Dkrkh-yCdC
+14. Sistemas de EDO y orden superior | 1JJBTaBQtDD7wsrxhv4J5SyDmZ4-3m-_3
+15. EDP: ecuación de calor y diferencias | 1UrlFezYyzwpm7F8amuWhQrfIxcsm1V47
+# Códigos en Python
+Bisección | 1vrz4lq1lLf-MmBSfWOog-kHnHv0__1pN
+Newton | 1zC2EEd_k8ilL1N2gYdpNIsXLg4yHfiaq
+Sistemas no lineales | 1n4rTNTyW9ntRdhofgrpZ1F9hARPUTL9B
+Interpolación de Lagrange | 1s6R_iDF1MBklW4jcemJsy-HTomcoc9Q3
+Interpolación de Newton | 1-NCTJ_WOhpDnxaaYzP-wwkC6CL0TxFjp
+Derivación numérica | 19cHyTUb5q5la4tR7gVpAfGQnmd23Ur8H
+# Códigos en MATLAB
+Falsa posición | 1dPoCtHn8-gnb0Fl8B63Wn4SHlC8MrZY9
+Iteración de punto fijo | 1jdtm8nALRI095F0_3_RKZDNDzevZPHDe
+Sistemas no lineales | 14mVybqvCQf7ij0XBr6KMvLV5wsh210bD
+Derivación numérica | 1u9SHDx3pOgICOe8WL8TyMQDLIKqymQVa
+Integración numérica | 12NAtvqmU9AJnfEB7HYWmZwzfhysyKvtg
+Ajuste por mínimos cuadrados | 1fGFMOgZ5jgF2ilvQZbVqmcQ-0c264593
+Euler | 1kaQiLzRG687W3xiIpvL44K91e3WQsI38
+Euler mejorado | 1Gd2dUxQOfvOydUx2_0BbUiLsd8Rz2hL3
+
+== Postgrado
+
+= Introducción al Machine Learning
+desc: Algoritmos de aprendizaje automático para analizar datos y construir modelos predictivos.
+temas: Aprendizaje supervisado; Aprendizaje no supervisado
+# Clases
+Clase 0: Introducción al ML | 1vHeiqADRDOoDaEisRcna7kd8vbzS0yEg
+Clase 1: Exploratory Data Analysis | 1fu7_hRnrR9uhyRruYWRkvJUtYefGhn1t
+
+= Inferencia estadística
+desc: Técnicas para obtener conclusiones sobre una población y decidir en escenarios no determinísticos.
+temas: Muestras aleatorias; Distribuciones de muestreo; Estimación; Pruebas de hipótesis; ANOVA; Regresión lineal
+# Lecturas
+1. Muestras aleatorias | 1bQZSqxMh51OHHWMnDPTrBD3e-4sVx2tr
+2. Distribuciones de muestreo I | 1AxiJYljV69y-6dBJkoAKhT7eqXyOLPHa
+3. Distribuciones de muestreo II | 1G6iUf-69p8_BskMtN2Hq8J1uF3fo4Upx
+4. Intervalos de confianza | 10fOsZ1adsSp5j3re1jWFbWDM1WR7QHkV
+5. Introducción a las pruebas de hipótesis | 1FZDr3t4ewyzo-m31Q018iQ7OqxXFCRt4
+6. Pruebas sobre la media de una población normal | 1x8YqHWlJDTT2eQJfHf7M3Dw5XoERi0q8
+7. Pruebas sobre la varianza de una población normal | 116ojAKtKgWUkTvk9_q45qf47mzJM8dmQ
+
+= Investigación de operaciones
+desc: Modelado y optimización de procesos de producción y servicios para apoyar decisiones.
+temas: Programación lineal; Programación no lineal; Programación por metas; Programación dinámica; Inventarios; Colas; Teoría de juegos
+# Casos y modelos
+Programación entera | 1yPUfhvsx7ie_wJ68OFSbsCN6N4ziiXjH
+Procesos estocásticos | 1edo3P7Ma-oToE0wrBhb2ZcV_sESH8fOY
+Programación no lineal | 1yqNahGmwN8u6aCuZAZhtEq1X5xmgBGmQ
+Análisis de sensibilidad en programación lineal | 1igGlLFH46yg5hIpTf2f0W1qpl1Rfcf-x
+Modelos de transporte y asignación | 1CM-qCiVSV8NFKvbQcokoJCkQGhsmj8_Q
+Transporte y asignación: teoría y ejemplos de modelado | 1R6s1L9_74mpAg7pgUgYF7V3mM9V4wy1D
+Decisiones sobre inventarios | 1y9uV074U_fa7sXecO-_lQ3u187T1tku2
+Modelo estratégico de planificación de inventarios (MEPI) | 14YXBclX7oyERvMfMxqda8WgdQeJuX8cN
+Análisis de mejora para un proceso productivo | 1xbGgQxxpuZVLeJm10HQwl-dDsYYy8rt_
+Programación lineal: caso Electrónica C.A. | 106eq8WZZnJSee4ilMnLDODnQD4JMsXYi
+Diseño de puestos de trabajo | 1cvvXIDrNIYQSVSUzziioh_YHWb5n7S20
+# Análisis paramétrico en programación entera
+Perturbaciones en el lado derecho | 1fsPTELR3NS5HZZOLTQkqNOnlTEgDK-lA
+Lado derecho y variables binarias | 1HfI9207ywoMqM1haGLXuzAPCYS0r3ht_
+Lado derecho y variables enteras | 1KbOegm5wU0cmzVV50gEEVmH54HHiwDHL
+Función objetivo y variables binarias | 1NnRtau1cSQ0kp8MxMi4Tl7ws6HZGGNkE
+Matriz de restricciones y variables binarias | 1jrab9CvksGd4enuI4nNlPR-tGDxAHFEK
+# Seminarios con WINQSB
+Programación lineal | 113x3yVhRr5p5nC_-EbnVanRWhTiywR4K
+Programación lineal entera | 1CzSmVh1aGMo38qDVEbYPnLo6jIuCQ4cz
+Programación lineal entera paramétrica | 1zgW92vJFswPAKhT0V--VHyGFjdj4zeaP
+
+= Teoría de toma de decisiones multicriterio
+desc: Modelado e interpretación de decisiones reales con criterios en conflicto.
+temas: Introducción; Escuela americana; Escuela francesa; Métodos Goal; Métodos híbridos
+# Lecturas
+1. Introducción | 1VJI96avnHysFmfGJo_HrzTYgRxPR17vZ
+2. AHP | 1JdNrw9vOkOcUX0OY7aB-YzB7FmTdS7zS
+3. MAUT | 1OmOpv4BFu1K2vWsogoIJ2A_ImOYg4DGj
+4. ANP | 1m7mhnIRFLGHhwfc3HE8C34NTZvvqYD1E
+5. PROMETHEE | 13zSDvj5pkVuiGzM1pWCoeHFt6Wxr3NJ8
+7. TOPSIS | 1b-Yo2OAUF-ZBTTqX_Ts-KcwHfGQaRlFX
+
+= Toma de decisiones multiobjetivo
+desc: Modelos y algoritmos para decidir con varios objetivos a la vez.
+temas: Preliminares; Teoría de la utilidad; Optimización vectorial; Goal programming; Algoritmo de decisión multiobjetivo
+# Clases
+Clase 0: Preliminares | 1tAUcV3W-ZxRSThPqCgTXILxwUfT_-2or
+Clase 1: Introducción a la decisión multiobjetivo | 1yMZt_E5IiDksYa2R_zjok9ihYRl9P2Vj
+Clase 2: Teoría de optimización multiobjetivo | 1xiGz_DlV_VlOLZS5AKbcMYKccJi395yX
+Clase 3: Goal programming, modelo y algoritmos | 1yvK7dUfH8t7sLAu0w5PPJ7VG1hIZ6FZa
+</script>
+
+<script>
+(function(){
+  const lista = document.getElementById("lista");
+  let curso, ul;
+  function poner(padre, tag, texto){
+    const el = document.createElement(tag);
+    if (texto) el.textContent = texto;
+    padre.append(el);
+    return el;
+  }
+  function enlace(padre, texto, url){
+    const a = poner(padre, "a", texto);
+    a.href = url; a.target = "_blank"; a.rel = "noopener";
+  }
+  document.getElementById("contenido").textContent.split("\n").forEach(function(linea){
+    const l = linea.trim();
+    if (!l) return;
+    if (l.startsWith("== ")) poner(lista, "h2", l.slice(3));
+    else if (l.startsWith("= ")){
+      const d = poner(lista, "details");
+      poner(d, "summary", l.slice(2));
+      curso = poner(d, "div");
+      curso.className = "curso";
+    }
+    else if (l.startsWith("desc: ")) poner(curso, "p", l.slice(6));
+    else if (l.startsWith("temas: ")){
+      poner(curso, "h3", "Temario");
+      const t = poner(curso, "ul");
+      l.slice(7).split("; ").forEach(function(x){ poner(t, "li", x); });
+    }
+    else if (l.startsWith("video: ")){
+      poner(curso, "h3", "Video-clases");
+      enlace(poner(curso, "p"), "Ver lista en YouTube", "https://www.youtube.com/playlist?list=" + l.slice(7));
+    }
+    else if (l.startsWith("# ")){
+      poner(curso, "h3", l.slice(2));
+      ul = poner(curso, "ul");
+    }
+    else {
+      const p = l.split(" | ");
+      enlace(poner(ul, "li"), p[0], p[1].startsWith("http") ? p[1] : "https://drive.google.com/open?id=" + p[1]);
+    }
+  });
+})();
+</script>
+</body>
+</html>
