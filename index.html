@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gerardo Dos Ramos</title>
-<meta name="description" content="Gerardo Dos Ramos, Data &amp; Analytics Manager y doctorando en Ciencia de Datos. Business intelligence, machine learning, teoría de grafos y reinforcement learning.">
+<meta name="description" content="Gerardo Dos Ramos, Data Science Manager y candidato a doctor en Ciencia de Datos. Business intelligence, visualización de datos y geometric deep learning.">
 <link rel="canonical" href="https://gerardodosramos.com/">
 <link href="https://fonts.googleapis.com/css2?family=Libertinus+Sans&family=Libertinus+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
@@ -18,7 +18,7 @@ a:focus-visible{outline:2px solid var(--acento);outline-offset:4px}
 h1,h2,h3{font-weight:400;line-height:1.12;margin:0}
 h1{font-size:clamp(40px,6.4vw,64px);letter-spacing:-.01em}
 h2{font-size:34px}
-h3{font-size:27px;line-height:1.25;margin-bottom:12px}
+h3{font-size:30px;line-height:1.2;margin-bottom:12px}
 p{margin:0 0 14px}
 .etiqueta{font:400 14px/1.4 "Libertinus Sans","Gill Sans",sans-serif;letter-spacing:.16em;
   text-transform:uppercase;color:var(--acento);margin-bottom:16px}
@@ -30,20 +30,20 @@ p{margin:0 0 14px}
 .menu a{border-bottom:2px solid transparent}
 .menu a:hover{color:var(--acento)}
 
-.avila{display:block;width:100%;height:clamp(220px,34vw,460px);object-fit:cover;object-position:50% 60%;
+.avila{display:block;width:100%;height:clamp(150px,16vw,260px);object-fit:cover;object-position:50% 48%;
   background:var(--acento)}
-body:has(section:target:not(#inicio)) .avila{height:clamp(120px,15vw,200px)}
+body:has(section:target:not(#inicio)) .avila{height:clamp(110px,11vw,170px)}
 
 main{padding-block:56px 96px}
-.presentacion{display:grid;grid-template-columns:1fr 240px;gap:56px;align-items:start}
-.cargo{font-size:25px;line-height:1.4}
+.presentacion{display:grid;grid-template-columns:1fr 210px;gap:56px;align-items:center}
+.cargo{font-size:25px;line-height:1.4;margin:0}
 .texto{max-width:33em}
-.retrato{position:relative;overflow:hidden;aspect-ratio:4/5;background:var(--linea)}
-.retrato img{position:absolute;width:192.4%;max-width:none;height:auto;left:-63.7%;top:-5.8%}
+.retrato{position:relative;overflow:hidden;aspect-ratio:1;border-radius:50%;background:var(--linea)}
+.retrato img{position:absolute;width:157%;max-width:none;height:auto;left:-42.8%;top:-6.6%}
 .perfiles{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:56px}
 .bloque{margin-top:56px}
 .destacado{background:#eff2f6;padding:32px 36px}
-.destacado p:last-child{margin-bottom:0}
+.destacado p:last-child{margin-bottom:0;max-width:36em}
 .fila{display:grid;grid-template-columns:170px 1fr;gap:24px;padding:18px 0;border-top:1px solid var(--linea)}
 .fila:last-child{border-bottom:1px solid var(--linea)}
 .fila p{margin:0}
@@ -65,8 +65,8 @@ body:has(#experiencia:target) .menu a[href="#experiencia"]{color:var(--acento);b
 
 @media(max-width:700px){
   body{font-size:19px}
-  .presentacion{grid-template-columns:1fr;gap:32px}
-  .retrato{width:180px;order:-1}
+  .presentacion{grid-template-columns:1fr;gap:28px}
+  .retrato{width:160px;order:-1}
   .perfiles{grid-template-columns:1fr;gap:36px}
   .destacado{padding:24px}
   .fila{grid-template-columns:1fr;gap:2px}
@@ -97,8 +97,8 @@ body:has(#experiencia:target) .menu a[href="#experiencia"]{color:var(--acento);b
     <div class="presentacion">
       <div>
         <h1 class="filete">Gerardo Dos Ramos</h1>
-        <p class="cargo"><span lang="en">Data &amp; Analytics Manager</span><br>
-        Doctorando en Ciencia de Datos</p>
+        <p class="cargo"><span lang="en">Data Science Manager</span><br>
+        Candidato a doctor en Ciencia de Datos</p>
       </div>
       <div class="retrato"><img src="assets/perfil.jpg" alt="Gerardo Dos Ramos"></div>
     </div>
@@ -106,21 +106,18 @@ body:has(#experiencia:target) .menu a[href="#experiencia"]{color:var(--acento);b
     <div class="perfiles">
       <div>
         <p class="etiqueta">Industria</p>
-        <p>Más de quince años en operaciones, business intelligence y machine learning. Dirijo un equipo de cinco analistas.</p>
-        <p><a href="#experiencia">Ver experiencia</a></p>
+        <p>Creo soluciones de business intelligence, visualización de datos y data science para empresas líderes en Latinoamérica.</p>
       </div>
       <div>
         <p class="etiqueta">Academia</p>
-        <p>Investigo redes neuronales de grafos y aprendizaje por refuerzo. Soy profesor de pregrado y postgrado.</p>
-        <p><a href="#investigacion">Ver investigación</a></p>
+        <p>Investigo en <em lang="en">geometric deep learning</em>: cómo aprenden las redes neuronales sobre grafos y hasta dónde generalizan.</p>
       </div>
     </div>
 
     <div class="bloque destacado">
       <p class="etiqueta">En desarrollo</p>
-      <h3>Medición del impacto de la formación en la productividad</h3>
-      <p>Una metodología para medir de forma confiable la autonomía de las personas y la transferencia de lo aprendido al puesto de trabajo.</p>
-      <p><a href="#experiencia">Conocer la metodología</a></p>
+      <h3>¿Cuánto aporta la formación a la productividad?</h3>
+      <p>Una metodología innovadora, con ciencia de datos y rigor estadístico, para medir cuánto de lo aprendido se convierte en autonomía y resultados en el trabajo.</p>
     </div>
 
     <div class="bloque">
@@ -143,7 +140,7 @@ body:has(#experiencia:target) .menu a[href="#experiencia"]{color:var(--acento);b
 
     <div class="bloque">
       <p class="etiqueta">Formación</p>
-      <div class="fila"><p class="gris">Doctorado</p><p>Ciencia de Datos, Universidad Adolfo Ibáñez. En curso</p></div>
+      <div class="fila"><p class="gris">Doctorado (c)</p><p>Ciencia de Datos, Universidad Adolfo Ibáñez</p></div>
       <div class="fila"><p class="gris">Magíster</p><p>Data Science, Centro Europeo de Postgrado</p></div>
       <div class="fila"><p class="gris">Magíster</p><p>Investigación de Operaciones, Universidad Central de Venezuela</p></div>
       <div class="fila"><p class="gris">Especialización</p><p>Big Data para la toma de decisiones, Pontificia Universidad Católica de Chile</p></div>
@@ -155,9 +152,12 @@ body:has(#experiencia:target) .menu a[href="#experiencia"]{color:var(--acento);b
   <!-- ==================== INVESTIGACIÓN ==================== -->
   <section id="investigacion">
     <h2 class="filete">Investigación</h2>
-    <p>Teoría de grafos</p>
-    <p>Aprendizaje de representaciones en grafos (<em lang="en">graph representation learning</em>)</p>
-    <p>Aprendizaje por refuerzo (<em lang="en">reinforcement learning</em>)</p>
+    <div class="texto">
+      <p>Investigo en <em lang="en">geometric deep learning</em>, el aprendizaje profundo sobre datos con estructura, como los grafos. Trabajo en tres líneas:</p>
+      <p>Teoría de grafos</p>
+      <p>Aprendizaje de representaciones en grafos (<em lang="en">graph representation learning</em>)</p>
+      <p>Aprendizaje por refuerzo (<em lang="en">reinforcement learning</em>)</p>
+    </div>
   </section>
 
   <!-- ==================== TESIS ==================== -->
@@ -165,7 +165,7 @@ body:has(#experiencia:target) .menu a[href="#experiencia"]{color:var(--acento);b
     <h2 class="filete">Tesis doctoral</h2>
     <div class="texto">
       <p><em lang="en">Characterizing Out-of-Distribution Extrapolation in Graph Neural Network-Based Agents on Combinatorial Problems</em></p>
-      <p class="gris">Doctorado en Ciencia de Datos, Universidad Adolfo Ibáñez. En curso.</p>
+      <p class="gris">Candidato a doctor en Ciencia de Datos, Universidad Adolfo Ibáñez.</p>
     </div>
   </section>
 
@@ -191,63 +191,33 @@ body:has(#experiencia:target) .menu a[href="#experiencia"]{color:var(--acento);b
         <p class="gris">Manuscrito enviado</p>
       </div>
     </div>
-    <!-- SEGUNDO ARTÍCULO: completa los datos y borra esta línea y la de cierre
     <div class="fila">
-      <p class="gris">AÑO</p>
+      <p class="gris">2020</p>
       <div>
-        <p><a href="https://drive.google.com/file/d/1nC08Z3UImi-HpZPy4I2KJvopmYL27t8k/view"><em>TÍTULO</em></a></p>
-        <p class="gris">REVISTA, volumen y páginas</p>
+        <p><a href="https://drive.google.com/file/d/1nC08Z3UImi-HpZPy4I2KJvopmYL27t8k/view" target="_blank" rel="noopener"><em>Problema paramétrico de programación entera binaria relativo al lado derecho: una aplicación en gerencia de proyectos</em></a></p>
+        <p class="gris">Documento de trabajo, Universidad Central de Venezuela</p>
       </div>
     </div>
-    -->
   </section>
 
   <!-- ==================== EXPERIENCIA ==================== -->
   <section id="experiencia">
     <h2 class="filete">Experiencia</h2>
-    <div class="texto">
-      <p>Convierto preguntas de negocio en indicadores, modelos y automatizaciones que ayudan a tomar decisiones concretas.</p>
-    </div>
-
-    <div class="bloque destacado">
-      <p class="etiqueta">En desarrollo</p>
-      <h3>Medición del impacto de la formación en la productividad</h3>
-      <p>Desarrollo una metodología de gestión para medir de forma confiable la autonomía de las personas y la transferencia de lo aprendido al puesto de trabajo. Su propósito es estimar, con rigor estadístico, cuánto aporta la formación a la productividad de una organización.</p>
-    </div>
-
-    <div class="bloque">
-      <p class="etiqueta">Trayectoria</p>
-      <div class="fila">
-        <p class="gris">2021 a hoy</p>
-        <div>
-          <p><span lang="en">Data &amp; Analytics Manager</span>, XP Capacitación</p>
-          <p class="gris">Data science y business intelligence para empresas: indicadores de gestión, análisis estadístico, bases de datos y visualización en tiempo real.</p>
-        </div>
-      </div>
-      <div class="fila">
-        <p class="gris">2013 a 2021</p>
-        <div>
-          <p>Profesor investigador, Universidad Central de Venezuela</p>
-          <p class="gris">Facultad de Ingeniería, Matemática Aplicada y postgrado en Investigación de Operaciones. Jefe del área de Estadística y Ecuaciones Diferenciales.</p>
-        </div>
-      </div>
-      <div class="fila">
-        <p class="gris">2009 a 2013</p>
-        <div>
-          <p>Gerente de Operaciones, Red de Franquicias Dr. Cartucho</p>
-          <p class="gris">Cadena de suministro para 60 tiendas en Venezuela, Colombia y Panamá, modelos de inventario y negociación internacional.</p>
-        </div>
+    <div class="fila">
+      <p class="gris">2021 a hoy</p>
+      <div>
+        <p><span lang="en">Data Science Manager</span>, XP</p>
+        <p class="gris">Estrategia de datos, business intelligence, modelos predictivos y automatización con IA para marcas líderes de retail, consumo masivo, farmacia y food service.</p>
       </div>
     </div>
-
-    <div class="bloque">
-      <p class="etiqueta">Especialidades</p>
-      <div class="fila"><p class="gris">Business intelligence</p><p>Indicadores comerciales y operativos, y reportes ejecutivos automatizados en Power BI.</p></div>
-      <div class="fila"><p class="gris">Machine learning</p><p>Modelos predictivos en Python, como pronósticos de demanda integrados a la planificación.</p></div>
-      <div class="fila"><p class="gris">Industrias</p><p>Retail, consumo masivo, industria farmacéutica, food service y formación corporativa.</p></div>
+    <div class="fila">
+      <p class="gris">2016 a 2021</p>
+      <div>
+        <p>Profesor investigador, Universidad Central de Venezuela</p>
+        <p class="gris">Investigación de operaciones: optimización, modelos estocásticos y programación matemática.</p>
+      </div>
     </div>
-
-    <p style="margin-top:32px"><a href="https://www.linkedin.com/in/gerardo2ramos/" target="_blank" rel="noopener">Ver trayectoria completa en LinkedIn</a></p>
+    <p style="margin-top:32px"><a href="https://www.linkedin.com/in/gerardo2ramos/" target="_blank" rel="noopener">Ver resultados y trayectoria en LinkedIn</a></p>
   </section>
 
 </main>
