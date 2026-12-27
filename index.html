@@ -3,509 +3,80 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gerardo Dos Ramos, investigación y docencia en ciencia de datos</title>
-<meta name="description" content="Gerardo Dos Ramos estudia y enseña cómo tomar mejores decisiones con datos incompletos. Investigación, docencia, charlas y trayectoria en Data &amp; Analytics.">
-<meta name="author" content="Gerardo Dos Ramos">
-<meta name="theme-color" content="#2336c4">
+<title>Gerardo Dos Ramos</title>
+<meta name="description" content="Gerardo Dos Ramos. Doctorando en Ciencia de Datos, profesor universitario y Data &amp; Analytics Manager. Investiga redes neuronales y coloración de grafos.">
 <link rel="canonical" href="https://gerardodosramos.com/">
 <meta property="og:type" content="profile">
 <meta property="og:locale" content="es_CL">
+<meta property="og:title" content="Gerardo Dos Ramos">
+<meta property="og:description" content="Redes neuronales y coloración de grafos. Investigación, docencia y práctica profesional en ciencia de datos.">
 <meta property="og:url" content="https://gerardodosramos.com/">
-<meta property="og:title" content="Gerardo Dos Ramos, investigación y docencia en ciencia de datos">
-<meta property="og:description" content="Cómo decidir cuando los datos no alcanzan. Investigación, docencia y charlas.">
 <meta property="og:image" content="https://gerardodosramos.com/assets/gerardo.jpg">
-<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <style>
-:root{
-  --azul:#2336c4; --azul-hondo:#1a289a; --niebla:#e6ebfa;
-  --amarillo:#ffc72e; --tinta:#16213a; --gris:#53607a; --linea:#cdd5e6;
-  --sans:"Schibsted Grotesk",system-ui,sans-serif;
-  --serif:"Literata",Georgia,serif;
-}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:#fff;color:var(--tinta);font:400 18px/1.65 var(--serif)}
-h1,h2,h3,p,ul,figure{margin:0}
-h1,h2,h3{font-family:var(--sans);font-weight:600;letter-spacing:-.022em;text-wrap:balance}
-h2{font-size:clamp(2rem,4.2vw,3.1rem);line-height:1.08}
-h3{font-size:1.35rem;line-height:1.25}
-a{color:var(--azul);text-underline-offset:.18em}
-img{display:block;max-width:100%}
-[hidden]{display:none!important}
-:focus-visible{outline:3px solid var(--amarillo);outline-offset:3px;box-shadow:0 0 0 3px var(--tinta)}
-.ancho{width:min(1160px,100% - 48px);margin-inline:auto}
-.saltar{position:absolute;left:-9999px}
-.saltar:focus{left:12px;top:12px;z-index:9;background:#fff;padding:10px 16px}
-.boton{display:inline-block;font:600 1rem/1.2 var(--sans);padding:14px 20px;border:2px solid transparent;
-  border-radius:4px;background:var(--azul);color:#fff;text-decoration:none;cursor:pointer}
-.boton:hover{background:var(--azul-hondo)}
-
-/* Portada */
-.portada{background:var(--azul);color:#fff}
-.barra{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;padding-block:24px;font-family:var(--sans)}
-.barra a{color:#fff;text-decoration:none}
-.barra a:hover{text-decoration:underline}
-.nombre{font-weight:700;font-size:1.1rem}
-.menu{display:flex;flex-wrap:wrap;gap:4px 24px;font-size:1rem}
-.apertura{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;padding-block:64px 96px}
-h1{font-size:clamp(2.6rem,5.4vw,4.5rem);line-height:1.01;letter-spacing:-.035em}
-.entrada{margin-top:28px;font-size:1.15rem;max-width:33em}
-
-/* Experimento */
-.experimento h2{font-size:1.4rem;line-height:1.25}
-.experimento>p{margin-top:10px;font-size:1rem;max-width:36em}
-.grafico{position:relative;height:270px;margin-top:22px;border-bottom:2px solid #fff}
-.grafico svg{position:absolute;inset:0;width:100%;height:100%}
-.umbral{position:absolute;left:50%;top:0;bottom:0;border-left:2px dashed rgba(255,255,255,.75)}
-.umbral span{position:absolute;left:10px;top:-4px;white-space:nowrap;font:500 .9rem/1.3 var(--sans)}
-.dato{position:absolute;bottom:-7px;width:12px;height:12px;margin-left:-6px;border-radius:50%;
-  background:#fff;border:2px solid var(--azul)}
-.real{position:absolute;top:34px;bottom:0;border-left:4px solid #fff}
-.eje{display:flex;justify-content:space-between;margin-top:10px;font:400 .9rem/1.3 var(--sans)}
-.lectura{margin-top:18px;min-height:3.3em;font:500 1.08rem/1.5 var(--sans)}
-.controles{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
-.portada .boton{background:transparent;border-color:#fff;color:#fff}
-.portada .boton:hover{background:var(--azul-hondo)}
-.portada .boton.fuerte{background:var(--amarillo);border-color:var(--amarillo);color:var(--tinta)}
-.portada .boton.fuerte:hover{background:#ffd65f}
-.boton:disabled{opacity:.5;cursor:not-allowed}
-
-/* Secciones */
-.bloque{padding-block:112px}
-.bloque+.bloque{padding-top:0}
-.dos{display:grid;grid-template-columns:4fr 7fr;gap:72px}
-.intro{margin-top:20px;color:var(--gris);max-width:32em}
-.preguntas{list-style:none;padding:0}
-.preguntas li+li{margin-top:44px}
-.preguntas h3{font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.15}
-.preguntas p{margin-top:10px;max-width:37em}
-.sub{margin-top:72px}
-.registro{list-style:none;padding:0;margin-top:20px}
-.registro li{display:grid;grid-template-columns:150px 1fr;gap:24px;padding-block:18px;border-top:1px solid var(--linea)}
-.registro time,.registro .cuando{font:500 1rem/1.6 var(--sans);color:var(--gris)}
-.registro b{font:600 1.1rem/1.4 var(--sans)}
-.registro p{color:var(--gris);font-size:1rem}
-.perfiles{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:24px;font-family:var(--sans)}
-
-/* Charlas */
-.charlas{background:var(--niebla)}
-.charlas details{border-top:2px solid var(--tinta)}
-.charlas details:last-of-type{border-bottom:2px solid var(--tinta)}
-.charlas summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:24px;
-  padding-block:22px;font:600 clamp(1.25rem,2.2vw,1.6rem)/1.2 var(--sans);letter-spacing:-.015em}
-.charlas summary::-webkit-details-marker{display:none}
-.charlas summary::after{content:"+";font-weight:400;font-size:1.8rem;line-height:.8}
-.charlas details[open] summary::after{content:"\2212"}
-.charlas details p{max-width:37em;padding-bottom:14px}
-.charlas details p:last-child{padding-bottom:26px;color:var(--gris)}
-.charlas .boton{margin-top:32px}
-.charlas .registro li{border-color:#b5c1dd}
-
-/* Docencia */
-.aulas{display:grid;grid-template-columns:1fr 1fr;gap:48px}
-.aulas p{margin-top:10px}
-.docencia{padding-top:112px!important}
-
-/* Trayectoria */
-.trayecto{display:grid;grid-template-columns:5fr 7fr;gap:72px;align-items:center}
-.trayecto img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 14%}
-.trayecto p{margin-top:20px;max-width:36em}
-.trayecto .boton{margin-top:30px}
-
-/* Contacto */
-.contacto{background:var(--amarillo);padding-block:96px}
-.motivos{list-style:none;padding:0}
-.motivos a{display:block;padding-block:20px;border-top:2px solid var(--tinta);color:var(--tinta);
-  text-decoration:none;font:600 clamp(1.35rem,2.8vw,2rem)/1.2 var(--sans);letter-spacing:-.02em}
-.motivos li:last-child a{border-bottom:2px solid var(--tinta)}
-.motivos a:hover{text-decoration:underline}
-.contacto .intro{color:var(--tinta)}
-.contacto .intro a{color:var(--tinta)}
-footer{padding-block:28px;font:400 .95rem/1.5 var(--sans);color:var(--gris)}
-footer .ancho{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
-
-@media(max-width:900px){
-  .apertura,.dos,.trayecto{grid-template-columns:1fr;gap:44px}
-  .apertura{padding-block:36px 64px}
-  .bloque{padding-block:72px}
-  .docencia{padding-top:72px!important}
-  .contacto{padding-block:72px}
-  .trayecto figure{max-width:420px}
+body{margin:0;background:#fff;color:#1c2430;font:400 18px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+.pagina{width:min(1000px,100% - 48px);margin:88px auto;display:grid;grid-template-columns:260px 1fr;gap:80px}
+aside{position:sticky;top:48px;align-self:start}
+img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 14%}
+aside p{margin:18px 0 0;font-size:16px}
+aside a{display:block;width:fit-content}
+h1{margin:0 0 20px;font-size:40px;line-height:1.1;font-weight:600;letter-spacing:-.02em}
+h2{margin:52px 0 12px;font-size:21px;line-height:1.3;font-weight:600}
+p{margin:0 0 12px}
+ul{margin:0;padding:0;list-style:none}
+li{margin-bottom:12px}
+a{color:#0b4f9e;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid #0b4f9e;outline-offset:3px}
+@media(max-width:760px){
+  .pagina{grid-template-columns:1fr;gap:36px;margin:32px auto 56px}
+  aside{position:static}
+  img{width:180px}
+  h1{font-size:34px}
 }
-@media(max-width:600px){
-  body{font-size:17px}
-  .aulas{grid-template-columns:1fr;gap:32px}
-  .registro li{grid-template-columns:1fr;gap:2px}
-  .grafico{height:220px}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<a class="saltar" href="#contenido">Saltar al contenido</a>
+<div class="pagina">
 
-<header class="portada">
-  <div class="ancho barra">
-    <a class="nombre" href="/">Gerardo Dos Ramos</a>
-    <nav class="menu" aria-label="Principal">
-      <a href="#investigacion">Investigación</a>
-      <a href="#charlas">Charlas</a>
-      <a href="#docencia">Docencia</a>
-      <a href="#trayectoria">Trayectoria</a>
-      <a href="#contacto">Contacto</a>
-    </nav>
-  </div>
+  <aside>
+    <img src="assets/gerardo.jpg" width="740" height="925" alt="Retrato de Gerardo Dos Ramos">
+    <p>Santiago, Chile</p>
+    <p>
+      <a href="mailto:2ramosmanuel@gmail.com">2ramosmanuel@gmail.com</a>
+      <a href="https://www.linkedin.com/in/gerardo2ramos/">LinkedIn</a>
+      <!-- <a href="https://orcid.org/...">ORCID</a> -->
+      <!-- <a href="https://scholar.google.com/...">Google Scholar</a> -->
+    </p>
+  </aside>
 
-  <div class="ancho apertura">
-    <div>
-      <h1>Estudio cómo decidir cuando los datos no alcanzan.</h1>
-      <p class="entrada">Soy doctorando en Ciencia de Datos, profesor universitario y Data &amp; Analytics Manager en Santiago de Chile. Investigo, enseño y aplico lo mismo: cuánta evidencia necesita una buena decisión.</p>
-    </div>
+  <main>
+    <h1>Gerardo Dos Ramos</h1>
+    <p>Doctorando en Ciencia de Datos, profesor universitario y Data &amp; Analytics Manager.</p>
 
-    <section class="experimento" aria-labelledby="exp-titulo">
-      <h2 id="exp-titulo">Haz la prueba: ¿repones este producto?</h2>
-      <p>Conviene reponer si vende más de 50 unidades por semana. No conoces la venta real, pero puedes observar semanas antes de decidir.</p>
-      <div class="grafico" id="grafico" aria-hidden="true">
-        <svg viewBox="0 0 1000 270" preserveAspectRatio="none">
-          <path id="curva" fill="#8f9cf0"></path>
-          <path id="curva-si" fill="#ffc72e"></path>
-        </svg>
-        <div class="umbral"><span>Conviene reponer</span></div>
-        <div id="datos"></div>
-        <div class="real" id="real" hidden></div>
-      </div>
-      <div class="eje" aria-hidden="true"><span>0</span><span>25</span><span>50</span><span>75</span><span>100 unidades</span></div>
-      <p class="lectura" id="lectura" aria-live="polite"></p>
-      <div class="controles">
-        <button class="boton fuerte" id="observar" type="button">Observar una semana</button>
-        <button class="boton" id="si" type="button">Reponer</button>
-        <button class="boton" id="no" type="button">No reponer</button>
-        <button class="boton fuerte" id="otra" type="button" hidden>Probar con otro producto</button>
-      </div>
-    </section>
-  </div>
-</header>
+    <h2>Investigación</h2>
+    <p>Estudio qué aprenden las redes neuronales cuando resuelven problemas de coloración de grafos, y hasta dónde se mantiene lo aprendido cuando cambia el tamaño del grafo.</p>
 
-<main id="contenido">
-
-<section class="bloque" id="investigacion">
-  <div class="ancho">
-    <div class="dos">
-      <div>
-        <h2>Las preguntas que investigo</h2>
-        <p class="intro">Nacen de la práctica: las encontré trabajando con empresas y las estudio con método académico.</p>
-      </div>
-      <ul class="preguntas">
-        <li>
-          <h3>¿Cuánta evidencia basta para decidir?</h3>
-          <p>Esperar más datos también tiene un costo. Me interesa el punto en que una observación adicional deja de cambiar la decisión.</p>
-        </li>
-        <li>
-          <h3>¿Cuándo un modelo complejo supera a una regla simple?</h3>
-          <p>Machine learning aplicado al pronóstico de demanda, comparado siempre con la alternativa más sencilla que podría funcionar.</p>
-        </li>
-        <li>
-          <h3>¿Por qué un equipo ignora un buen pronóstico?</h3>
-          <p>Un modelo solo sirve si alguien actúa con él. Estudio qué hace que las personas confíen en un resultado, lo usen o lo descarten.</p>
-        </li>
-      </ul>
-    </div>
-    <div class="sub" id="caja-publicaciones" hidden>
-      <h3>Publicaciones</h3>
-      <ul class="registro" id="publicaciones"></ul>
-    </div>
-    <div class="perfiles" id="perfiles" hidden></div>
-    <div class="sub" id="caja-notas" hidden>
-      <h3>Notas y ensayos</h3>
-      <ul class="registro" id="notas"></ul>
-    </div>
-  </div>
-</section>
-
-<section class="bloque charlas" id="charlas">
-  <div class="ancho">
-    <div class="dos">
-      <div>
-        <h2>Charlas para congresos, universidades y empresas</h2>
-        <p class="intro">Adapto cada una al público y al tiempo disponible.</p>
-        <a class="boton" href="mailto:2ramosmanuel@gmail.com?subject=Invitaci%C3%B3n%20a%20una%20charla&body=Evento%3A%0AFecha%20y%20lugar%3A%0AP%C3%BAblico%3A%0ATema%20de%20inter%C3%A9s%3A">Invitarme a un evento</a>
-      </div>
-      <div>
-        <details open>
-          <summary>Decidir a ciegas teniendo todos los datos</summary>
-          <p>Muchas organizaciones acumulan tableros y siguen decidiendo por intuición. Un método para empezar por la decisión y pedir solo los datos que pueden cambiarla.</p>
-          <p>Para equipos directivos y público general.</p>
-        </details>
-        <details>
-          <summary>La IA responde. ¿Quién hace las preguntas?</summary>
-          <p>Qué parte del trabajo analítico conviene delegar en la inteligencia artificial y qué criterio sigue siendo responsabilidad de las personas.</p>
-          <p>Para universidades, congresos y equipos profesionales.</p>
-        </details>
-        <details>
-          <summary>Del modelo a la tienda</summary>
-          <p>Lo que ocurre entre un buen resultado en Python y una persona que lo usa un lunes por la mañana. Lecciones de proyectos en retail y consumo masivo.</p>
-          <p>Para estudiantes y profesionales de datos.</p>
-        </details>
-      </div>
-    </div>
-    <div class="sub" id="caja-proximos" hidden>
-      <h3>Próximos eventos</h3>
-      <ul class="registro" id="proximos"></ul>
-    </div>
-    <div class="sub" id="caja-anteriores" hidden>
-      <h3>Participaciones anteriores</h3>
-      <ul class="registro" id="anteriores"></ul>
-    </div>
-  </div>
-</section>
-
-<section class="bloque docencia" id="docencia">
-  <div class="ancho">
-    <div class="dos">
-      <h2>Enseño a hacer mejores preguntas con datos</h2>
-      <div class="aulas">
-        <div>
-          <h3>En la universidad</h3>
-          <p>Soy profesor de asignaturas de pregrado y postgrado en ingeniería y ciencias.</p>
-        </div>
-        <div>
-          <h3>En las empresas</h3>
-          <p>Entreno a equipos comerciales y de operaciones para que lean datos con criterio y los usen en su trabajo diario.</p>
-        </div>
-      </div>
-    </div>
-    <div class="sub" id="caja-cursos" hidden>
-      <h3>Cursos</h3>
-      <ul class="registro" id="cursos"></ul>
-    </div>
-  </div>
-</section>
-
-<section class="bloque" id="trayectoria">
-  <div class="ancho trayecto">
-    <figure><img src="assets/gerardo.jpg" width="740" height="925" loading="lazy" alt="Retrato de Gerardo Dos Ramos"></figure>
-    <div>
-      <h2>Quince años llevando datos a la práctica</h2>
-      <p>Hoy soy Data &amp; Analytics Manager y dirijo un equipo de cinco analistas. Antes y en paralelo he trabajado en consultoría y operaciones para más de siete marcas líderes en Chile.</p>
-      <p>Mi experiencia abarca retail, consumo masivo, industria farmacéutica, food service y formación corporativa, con proyectos de business intelligence, machine learning y automatización con IA.</p>
-      <a class="boton" href="https://www.linkedin.com/in/gerardo2ramos/" target="_blank" rel="noopener">Ver mi trayectoria en LinkedIn</a>
-    </div>
-  </div>
-</section>
-
-<section class="contacto" id="contacto">
-  <div class="ancho dos">
-    <div>
-      <h2>Conversemos</h2>
-      <p class="intro">Elige un motivo y se abrirá un correo. También puedes escribirme directamente a <a href="mailto:2ramosmanuel@gmail.com">2ramosmanuel@gmail.com</a>.</p>
-    </div>
-    <ul class="motivos">
-      <li><a href="mailto:2ramosmanuel@gmail.com?subject=Invitaci%C3%B3n%20a%20una%20charla">Invitarme a una charla o clase</a></li>
-      <li><a href="mailto:2ramosmanuel@gmail.com?subject=Colaboraci%C3%B3n%20en%20investigaci%C3%B3n">Colaborar en una investigación</a></li>
-      <li><a href="mailto:2ramosmanuel@gmail.com?subject=Formaci%C3%B3n%20para%20un%20equipo">Formar a un equipo</a></li>
+    <h2>Conferencias</h2>
+    <ul>
+      <li><em lang="en">Size Extrapolation in Graph Neural Networks: Limits of a Learned Policy in a Graph Coloring Environment</em>. <a href="https://www.chisocnet.org/chisocnet-conference/iii-conference-2027">III Chilean Social Network Conference (ChiSocNet)</a>, Universidad Mayor, Santiago, 11 al 13 de enero de 2027.</li>
     </ul>
-  </div>
-</section>
-</main>
 
-<footer><div class="ancho"><span>© <span id="anio">2026</span> Gerardo Dos Ramos</span><span>Santiago, Chile</span></div></footer>
+    <h2>Artículos</h2>
+    <ul>
+      <li>Dos Ramos, G. (2026). <em lang="en">What Do Neural Networks Learn from Distributed Graph Coloring Algorithms?</em> Manuscrito enviado.</li>
+    </ul>
 
-<script type="application/ld+json">
-{
-  "@context":"https://schema.org","@type":"Person",
-  "name":"Gerardo Dos Ramos","jobTitle":"Data & Analytics Manager",
-  "description":"Doctorando en Ciencia de Datos, profesor universitario y Data & Analytics Manager.",
-  "url":"https://gerardodosramos.com/",
-  "image":"https://gerardodosramos.com/assets/gerardo.jpg",
-  "email":"mailto:2ramosmanuel@gmail.com",
-  "sameAs":["https://www.linkedin.com/in/gerardo2ramos/"],
-  "knowsAbout":["Ciencia de datos","Toma de decisiones","Machine Learning","Pronóstico de demanda","Business Intelligence"],
-  "address":{"@type":"PostalAddress","addressLocality":"Santiago","addressCountry":"CL"}
-}
-</script>
+    <h2>Docencia</h2>
+    <p>Asignaturas de pregrado y postgrado en ingeniería y ciencias. Formación de equipos comerciales y de operaciones en empresas.</p>
 
-<script>
-/* =====================================================================
-   TU CONTENIDO: esto es lo único que editas para actualizar la web.
-   Copia un ejemplo, pégalo entre los corchetes [ ] y cambia los textos.
-   Las listas vacías no se muestran. "enlace" es opcional.
-   Los eventos pasan solos de "próximos" a "anteriores" según su fecha.
-   ===================================================================== */
-const CONTENIDO = {
+    <h2>Experiencia</h2>
+    <p>Más de quince años en datos, en retail, consumo masivo, industria farmacéutica y food service. <a href="https://www.linkedin.com/in/gerardo2ramos/">Ver trayectoria en LinkedIn</a>.</p>
+  </main>
 
-  // { fecha: "2027-05-14", titulo: "Nombre de la charla", detalle: "Congreso, ciudad", enlace: "https://..." },
-  eventos: [
-  ],
-
-  // { cuando: "2027", titulo: "Título del artículo", detalle: "Autores. Revista o congreso", enlace: "https://doi.org/..." },
-  publicaciones: [
-  ],
-
-  // { cuando: "Marzo 2027", titulo: "Título de la nota", detalle: "Una frase de resumen", enlace: "https://..." },
-  notas: [
-  ],
-
-  // { cuando: "2026", titulo: "Nombre de la asignatura", detalle: "Universidad, pregrado o postgrado" },
-  cursos: [
-  ],
-
-  // { nombre: "Google Scholar", enlace: "https://..." },
-  perfiles: [
-  ]
-};
-</script>
-
-<script>
-(function(){
-  "use strict";
-  const $ = id => document.getElementById(id);
-  $("anio").textContent = new Date().getFullYear();
-
-  /* ---------- Listas de contenido ---------- */
-  function crear(tag, texto){
-    const el = document.createElement(tag);
-    if (texto) el.textContent = texto;
-    return el;
-  }
-  function enlazar(texto, url){
-    const a = crear("a", texto);
-    a.href = url; a.target = "_blank"; a.rel = "noopener";
-    return a;
-  }
-  function pintar(id, lista){
-    if (!lista.length) return;
-    lista.forEach(item => {
-      const li = crear("li"), cuerpo = crear("div"), titulo = crear("b");
-      let cuando;
-      if (item.fecha){
-        cuando = crear("time", new Date(item.fecha + "T12:00:00")
-          .toLocaleDateString("es-CL", {day:"numeric", month:"short", year:"numeric"}));
-        cuando.dateTime = item.fecha;
-      } else {
-        cuando = crear("span", item.cuando);
-        cuando.className = "cuando";
-      }
-      if (item.enlace) titulo.append(enlazar(item.titulo, item.enlace));
-      else titulo.textContent = item.titulo;
-      cuerpo.append(titulo);
-      if (item.detalle) cuerpo.append(crear("p", item.detalle));
-      li.append(cuando, cuerpo);
-      $(id).append(li);
-    });
-    $("caja-" + id).hidden = false;
-  }
-  const inicioHoy = new Date(); inicioHoy.setHours(0,0,0,0);
-  const esFuturo = e => new Date(e.fecha + "T12:00:00") >= inicioHoy;
-  const porFecha = (a,b) => a.fecha.localeCompare(b.fecha);
-  pintar("proximos", CONTENIDO.eventos.filter(esFuturo).sort(porFecha));
-  pintar("anteriores", CONTENIDO.eventos.filter(e => !esFuturo(e)).sort(porFecha).reverse());
-  pintar("publicaciones", CONTENIDO.publicaciones);
-  pintar("notas", CONTENIDO.notas);
-  pintar("cursos", CONTENIDO.cursos);
-  if (CONTENIDO.perfiles.length){
-    CONTENIDO.perfiles.forEach(p => $("perfiles").append(enlazar(p.nombre, p.enlace)));
-    $("perfiles").hidden = false;
-  }
-
-  /* ---------- Experimento: actualización bayesiana normal-normal ---------- */
-  const PREVIA = {m:50, s:16}, RUIDO = 14, UMBRAL = 50, MAXIMO = 12;
-  const quieto = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  let real, obs, vista = {...PREVIA}, cuadro;
-
-  function normal(m, s){
-    const u = 1 - Math.random(), v = Math.random();
-    return m + s * Math.sqrt(-2*Math.log(u)) * Math.cos(2*Math.PI*v);
-  }
-  function posterior(){
-    const p = 1/PREVIA.s**2 + obs.length/RUIDO**2;
-    const suma = obs.reduce((a,b) => a+b, 0);
-    return {m:(PREVIA.m/PREVIA.s**2 + suma/RUIDO**2)/p, s:Math.sqrt(1/p)};
-  }
-  function acumulada(z){
-    const t = 1/(1 + .2316419*Math.abs(z));
-    const d = .3989423*Math.exp(-z*z/2);
-    const q = d*t*(.3193815 + t*(-.3565638 + t*(1.781478 + t*(-1.821256 + t*1.330274))));
-    return z > 0 ? 1-q : q;
-  }
-  function probabilidad(){
-    const p = posterior();
-    return Math.min(99, Math.max(1, Math.round(100*acumulada((p.m-UMBRAL)/p.s))));
-  }
-  function area(m, s, desde){
-    let d = "M" + desde*10 + " 270";
-    for (let x = desde; x <= 100; x += .5){
-      const y = Math.exp(-.5*((x-m)/s)**2)/(s*2.5066);
-      d += "L" + x*10 + " " + (270 - y*2150).toFixed(1);
-    }
-    return d + "L1000 270Z";
-  }
-  function dibujar(e){
-    $("curva").setAttribute("d", area(e.m, e.s, 0));
-    $("curva-si").setAttribute("d", area(e.m, e.s, UMBRAL));
-  }
-  function mover(){
-    cancelAnimationFrame(cuadro);
-    const a = {...vista}, b = posterior(), t0 = performance.now();
-    if (quieto){ vista = b; dibujar(b); return; }
-    (function paso(t){
-      const k = Math.min(1, Math.max(0, (t-t0)/450)), f = 1-(1-k)**3;
-      vista = {m:a.m+(b.m-a.m)*f, s:a.s+(b.s-a.s)*f};
-      dibujar(vista);
-      if (k < 1) cuadro = requestAnimationFrame(paso);
-    })(t0);
-  }
-  function semanas(n){ return n === 1 ? "1 semana" : n + " semanas"; }
-  function terminado(fin){
-    ["observar","si","no"].forEach(id => $(id).hidden = fin);
-    $("otra").hidden = !fin;
-    $("real").hidden = !fin;
-  }
-  function nuevo(){
-    do { real = Math.round(normal(PREVIA.m, PREVIA.s)); }
-    while (real < 15 || real > 85 || Math.abs(real-UMBRAL) < 3);
-    obs = [];
-    $("datos").replaceChildren();
-    $("observar").disabled = false;
-    terminado(false);
-    $("lectura").textContent = "Sin datos, la probabilidad de que convenga reponer es 50 %.";
-    mover();
-  }
-  $("observar").addEventListener("click", () => {
-    const x = Math.round(Math.min(98, Math.max(2, normal(real, RUIDO))));
-    obs.push(x);
-    const punto = crear("span");
-    punto.className = "dato";
-    punto.style.left = x + "%";
-    $("datos").append(punto);
-    const lleno = obs.length >= MAXIMO;
-    $("observar").disabled = lleno;
-    $("lectura").textContent = "Esa semana vendió " + x + ". Con " + semanas(obs.length) +
-      " de datos, la probabilidad de que convenga es " + probabilidad() + " %." +
-      (lleno ? " Ya no hay más semanas: toca decidir." : "");
-    mover();
-  });
-  function decidir(repone){
-    const acierto = repone === (real > UMBRAL);
-    $("real").style.left = "calc(" + real + "% - 2px)";
-    terminado(true);
-    $("lectura").textContent = (acierto ? "Acertaste. " : "Esta vez no. ") +
-      "La venta real es de " + real + " por semana. Decidiste con " +
-      (obs.length ? semanas(obs.length) + " de datos" : "cero datos") +
-      " y una probabilidad de " + probabilidad() + " %.";
-    $("otra").focus({preventScroll:true});
-  }
-  $("si").addEventListener("click", () => decidir(true));
-  $("no").addEventListener("click", () => decidir(false));
-  $("otra").addEventListener("click", () => {
-    nuevo();
-    $("observar").focus({preventScroll:true});
-  });
-  nuevo();
-})();
-</script>
+</div>
 </body>
 </html>
