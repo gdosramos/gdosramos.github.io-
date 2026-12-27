@@ -1,66 +1,113 @@
-:root{--acento:#23466e;--tinta:#1f2328;--gris:#666c75;--linea:#dfe4ea;
-  --sans:"Libertinus Sans","Gill Sans",sans-serif}
-*{box-sizing:border-box}
-body{margin:0;background:#fff;color:var(--tinta);
-  font:400 20px/1.55 "Libertinus Serif","Palatino Linotype",Palatino,Georgia,serif}
-.ancho{width:min(960px,100% - 48px);margin-inline:auto}
-a{color:var(--acento);text-underline-offset:3px;text-decoration-thickness:1px}
-a:focus-visible,summary:focus-visible{outline:2px solid var(--acento);outline-offset:4px}
-h1,h2,h3{font-weight:400;line-height:1.12;margin:0}
-h1{font-size:clamp(40px,6.4vw,64px);letter-spacing:-.01em}
-h2{font-size:34px}
-p{margin:0 0 14px}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gerardo Dos Ramos</title>
+<meta name="description" content="Gerardo Dos Ramos, doctorando en Ciencia de Datos. Teoría de grafos, graph representation learning y reinforcement learning.">
+<link rel="canonical" href="https://gerardodosramos.com/">
+<link href="https://fonts.googleapis.com/css2?family=Libertinus+Sans&family=Libertinus+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="estilo.css" rel="stylesheet">
+<style>
+/* Cada sección se abre desde el menú */
+section{display:none;scroll-margin-top:100vh}
+section:target{display:block}
+body:not(:has(section:target)) #inicio{display:block}
+body:not(:has(section:target)) .menu a[href="#inicio"],
+body:has(#inicio:target) .menu a[href="#inicio"],
+body:has(#investigacion:target) .menu a[href="#investigacion"],
+body:has(#tesis:target) .menu a[href="#tesis"],
+body:has(#conferencias:target) .menu a[href="#conferencias"],
+body:has(#articulos:target) .menu a[href="#articulos"]{color:var(--acento);border-color:var(--acento)}
+</style>
+</head>
+<body>
 
-/* Etiqueta espaciada y filete corto, como en las clases */
-.etiqueta,.curso h3{font:400 14px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--acento)}
-.filete::after{content:"";display:block;width:52px;height:2px;background:var(--acento);margin:18px 0 24px}
+<header class="ancho barra">
+  <a class="nombre" href="#inicio">Gerardo Dos Ramos</a>
+  <nav class="menu" aria-label="Principal">
+    <a href="#inicio">Inicio</a>
+    <a href="#investigacion">Investigación</a>
+    <a href="#tesis">Tesis</a>
+    <a href="#conferencias">Conferencias</a>
+    <a href="#articulos">Artículos</a>
+    <a href="docencia.html">Docencia</a>
+    <a href="https://www.linkedin.com/in/gerardo2ramos/" target="_blank" rel="noopener">Experiencia</a>
+  </nav>
+</header>
 
-/* Menú */
-.barra{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 32px;padding-block:18px}
-.barra a{color:var(--tinta);text-decoration:none}
-.nombre{font-size:20px}
-.menu{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:18px}
-.menu a{border-bottom:2px solid transparent}
-.menu a:hover{color:var(--acento)}
-.menu a[aria-current]{color:var(--acento);border-color:var(--acento)}
+<img class="avila" src="assets/avila.jpg" alt="El Ávila y la Esfera Caracas, en Caracas, Venezuela">
 
-/* Foto del Ávila */
-.avila{display:block;width:100%;height:clamp(220px,34vw,460px);object-fit:cover;object-position:50% 60%;
-  background:var(--acento)}
-body.interior .avila,
-body:has(section:target:not(#inicio)) .avila{height:clamp(120px,15vw,200px)}
+<main class="ancho">
 
-main{padding-block:56px 96px}
-.presentacion{display:grid;grid-template-columns:1fr 240px;gap:56px;align-items:start}
-.texto{max-width:33em}
-.retrato{position:relative;overflow:hidden;aspect-ratio:4/5;background:var(--linea)}
-.retrato img{position:absolute;width:192.4%;max-width:none;height:auto;left:-63.7%;top:-5.8%}
-.reciente{margin-top:64px}
-.reciente .etiqueta{margin-bottom:16px}
-.fila{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:18px 0;border-top:1px solid var(--linea)}
-.fila:last-child{border-bottom:1px solid var(--linea)}
-.fila p{margin:0}
-.gris{color:var(--gris);font-size:18px}
-footer{padding-block:24px;border-top:1px solid var(--linea);color:var(--gris);font-size:17px}
+  <section id="inicio">
+    <div class="presentacion">
+      <div class="texto">
+        <h1 class="filete">Gerardo Dos Ramos</h1>
+        <p>Doctorando en Ciencia de Datos y profesor universitario. Investigo teoría de grafos, aprendizaje de representaciones en grafos y aprendizaje por refuerzo.</p>
+        <p><a href="mailto:2ramosmanuel@gmail.com">2ramosmanuel@gmail.com</a></p>
+      </div>
+      <div class="retrato"><img src="assets/perfil.jpg" alt="Gerardo Dos Ramos"></div>
+    </div>
+    <div class="reciente">
+      <p class="etiqueta">Reciente</p>
+      <div class="fila">
+        <p class="gris">Enero de 2027</p>
+        <div>
+          <p><a href="#conferencias"><em lang="en">Size Extrapolation in Graph Neural Networks</em></a></p>
+          <p class="gris">Conferencia, ChiSocNet, Santiago</p>
+        </div>
+      </div>
+      <div class="fila">
+        <p class="gris">2026</p>
+        <div>
+          <p><a href="#articulos"><em lang="en">What Do Neural Networks Learn from Distributed Graph Coloring Algorithms?</em></a></p>
+          <p class="gris">Manuscrito enviado</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-/* Docencia */
-#lista h2{margin:52px 0 14px}
-details{border-top:1px solid var(--linea)}
-details:last-of-type{border-bottom:1px solid var(--linea)}
-summary{display:flex;justify-content:space-between;gap:20px;padding:15px 0;cursor:pointer;list-style:none;font-size:22px;line-height:1.3}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--acento)}
-details[open] summary::after{content:"\2212"}
-summary:hover{color:var(--acento)}
-.curso{padding:0 0 30px}
-.curso h3{margin:26px 0 10px}
-.curso ul{list-style:none;margin:0;padding:0}
-.curso li{margin-bottom:7px;line-height:1.4}
-.solicitud{margin-top:60px}
+  <section id="investigacion">
+    <h2 class="filete">Investigación</h2>
+    <p>Teoría de grafos</p>
+    <p>Aprendizaje de representaciones en grafos (<em lang="en">graph representation learning</em>)</p>
+    <p>Aprendizaje por refuerzo (<em lang="en">reinforcement learning</em>)</p>
+  </section>
 
-@media(max-width:700px){
-  body{font-size:19px}
-  .presentacion{grid-template-columns:1fr;gap:32px}
-  .retrato{width:180px;order:-1}
-  .fila{grid-template-columns:1fr;gap:2px}
-}
+  <section id="tesis">
+    <h2 class="filete">Tesis doctoral</h2>
+    <div class="texto">
+      <p><em>Caracterización de la extrapolación fuera de distribución en agentes basados en redes neuronales de grafos sobre problemas combinatorios</em></p>
+      <p class="gris">Doctorado en Ciencia de Datos, Universidad Adolfo Ibáñez. En curso.</p>
+    </div>
+  </section>
+
+  <section id="conferencias">
+    <h2 class="filete">Conferencias</h2>
+    <div class="fila">
+      <p class="gris">Enero de 2027</p>
+      <div>
+        <p><em lang="en">Size Extrapolation in Graph Neural Networks: Limits of a Learned Policy in a Graph Coloring Environment</em></p>
+        <p class="gris"><a href="https://www.chisocnet.org/chisocnet-conference/iii-conference-2027">III Chilean Social Network Conference (ChiSocNet)</a>, Universidad Mayor, Santiago</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="articulos">
+    <h2 class="filete">Artículos</h2>
+    <div class="fila">
+      <p class="gris">2026</p>
+      <div>
+        <p><em lang="en">What Do Neural Networks Learn from Distributed Graph Coloring Algorithms?</em></p>
+        <p class="gris">Manuscrito enviado</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer><div class="ancho">Santiago, Chile</div></footer>
+
+</body>
+</html>
