@@ -30,9 +30,17 @@ p{margin:0 0 14px}
 .menu a{border-bottom:2px solid transparent}
 .menu a:hover{color:var(--acento)}
 
-.avila{display:block;width:100%;height:clamp(150px,16vw,260px);object-fit:cover;object-position:50% 48%;
-  background:var(--acento)}
+/* Foto de Soto y el Ávila */
+.avila{position:relative;overflow:hidden;height:clamp(150px,16vw,260px);background:var(--acento)}
 body:has(section:target:not(#inicio)) .avila{height:clamp(110px,11vw,170px)}
+.avila::before,.avila::after{content:"";position:absolute;background-image:url("assets/avila.jpg")}
+/* Fondo desenfocado que rellena los lados */
+.avila::before{inset:-40px;background-size:cover;background-position:50% 45%;filter:blur(26px)}
+/* Foto alejada: 4.05 controla la distancia y 60% la altura del encuadre */
+.avila::after{top:0;height:100%;aspect-ratio:4.05;left:50%;transform:translateX(-50%);
+  background-size:100% auto;background-position:50% 60%;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent)}
 
 main{padding-block:56px 96px}
 .presentacion{display:grid;grid-template-columns:1fr 210px;gap:56px;align-items:center}
@@ -88,7 +96,7 @@ body:has(#experiencia:target) .menu a[href="#experiencia"]{color:var(--acento);b
   </nav>
 </header>
 
-<img class="avila" src="assets/avila.jpg" alt="Esfera Caracas, de Jesús Soto, y El Ávila, en Caracas, Venezuela">
+<div class="avila" role="img" aria-label="Esfera Caracas, de Jesús Soto, y El Ávila, en Caracas, Venezuela"></div>
 
 <main class="ancho">
 
