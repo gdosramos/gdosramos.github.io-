@@ -2,648 +2,509 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gerardo Dos Ramos — Data &amp; Analytics · BI, ML e IA</title>
-
-<meta name="description" content="Portafolio de Gerardo Dos Ramos, Data & Analytics Manager. Quince años construyendo indicadores, modelos y automatizaciones en retail, consumo masivo, pharma y food service.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gerardo Dos Ramos, investigación y docencia en ciencia de datos</title>
+<meta name="description" content="Gerardo Dos Ramos estudia y enseña cómo tomar mejores decisiones con datos incompletos. Investigación, docencia, charlas y trayectoria en Data &amp; Analytics.">
 <meta name="author" content="Gerardo Dos Ramos">
-<meta name="theme-color" content="#eef0f3">
+<meta name="theme-color" content="#2336c4">
 <link rel="canonical" href="https://gerardodosramos.com/">
-
 <meta property="og:type" content="profile">
 <meta property="og:locale" content="es_CL">
 <meta property="og:url" content="https://gerardodosramos.com/">
-<meta property="og:title" content="Gerardo Dos Ramos — Data &amp; Analytics · BI, ML e IA">
-<meta property="og:description" content="Quince años convirtiendo datos en decisiones. Portafolio de trabajo en BI, machine learning y automatización.">
+<meta property="og:title" content="Gerardo Dos Ramos, investigación y docencia en ciencia de datos">
+<meta property="og:description" content="Cómo decidir cuando los datos no alcanzan. Investigación, docencia y charlas.">
 <meta property="og:image" content="https://gerardodosramos.com/assets/gerardo.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Gerardo Dos Ramos — Data &amp; Analytics · BI, ML e IA">
-<meta name="twitter:description" content="Quince años convirtiendo datos en decisiones. Portafolio de trabajo en BI, machine learning y automatización.">
-<meta name="twitter:image" content="https://gerardodosramos.com/assets/gerardo.jpg">
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-  :root{
-    --ink:#17172e; --paper:#eef0f3; --panel:#fafbfc;
-    --line:#d7dade; --line-2:#c3c7cd; --muted:#5a5a6e;
-    --accent:#a8660d; --accent-soft:#f4e6cd; --link:#3d3b96;
-    --maxw:1080px; --r:14px;
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth; scroll-padding-top:80px}
-  body{margin:0;background:var(--paper);color:var(--ink);
-    font-family:"Source Serif 4",Georgia,serif;font-size:18px;line-height:1.62;
-    -webkit-font-smoothing:antialiased;overflow-x:hidden}
-  h1,h2,h3,h4,nav,.btn,.eyebrow,.brand,.num,.chip{font-family:"Space Grotesk",system-ui,sans-serif}
-  .mono,.eyebrow,.kicker,.cap,.floattag,.step-n,.note,.chip,.stack span{font-family:"Space Mono",ui-monospace,monospace}
-  a{color:var(--link);text-decoration:none}
-  a:hover{text-decoration:underline}
-  img{max-width:100%}
-  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
-  .skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:12px 18px;z-index:100}
-  .skip:focus{left:0}
-  a:focus-visible,.btn:focus-visible,button:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:4px}
+:root{
+  --azul:#2336c4; --azul-hondo:#1a289a; --niebla:#e6ebfa;
+  --amarillo:#ffc72e; --tinta:#16213a; --gris:#53607a; --linea:#cdd5e6;
+  --sans:"Schibsted Grotesk",system-ui,sans-serif;
+  --serif:"Literata",Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--tinta);font:400 18px/1.65 var(--serif)}
+h1,h2,h3,p,ul,figure{margin:0}
+h1,h2,h3{font-family:var(--sans);font-weight:600;letter-spacing:-.022em;text-wrap:balance}
+h2{font-size:clamp(2rem,4.2vw,3.1rem);line-height:1.08}
+h3{font-size:1.35rem;line-height:1.25}
+a{color:var(--azul);text-underline-offset:.18em}
+img{display:block;max-width:100%}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--amarillo);outline-offset:3px;box-shadow:0 0 0 3px var(--tinta)}
+.ancho{width:min(1160px,100% - 48px);margin-inline:auto}
+.saltar{position:absolute;left:-9999px}
+.saltar:focus{left:12px;top:12px;z-index:9;background:#fff;padding:10px 16px}
+.boton{display:inline-block;font:600 1rem/1.2 var(--sans);padding:14px 20px;border:2px solid transparent;
+  border-radius:4px;background:var(--azul);color:#fff;text-decoration:none;cursor:pointer}
+.boton:hover{background:var(--azul-hondo)}
 
-  /* ---------- NAV ---------- */
-  header.nav{position:sticky;top:0;z-index:40;background:rgba(238,240,243,.88);
-    backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-  .brand{font-weight:700;font-size:15.5px;letter-spacing:-.01em;color:var(--ink);white-space:nowrap}
-  .brand .dot{color:var(--accent)}
-  .brand small{display:block;font-family:"Space Mono",monospace;font-size:9.5px;
-    letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:400;margin-top:1px}
-  nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:14px;font-weight:500;align-items:center}
-  nav a{color:var(--ink);padding:6px 0;position:relative}
-  nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--accent);
-    transform:scaleX(0);transform-origin:left;transition:transform .2s}
-  nav a:hover{text-decoration:none}
-  nav a:hover::after,nav a[aria-current="true"]::after{transform:scaleX(1)}
-  .burger{display:none;background:none;border:1.5px solid var(--line-2);border-radius:8px;
-    width:42px;height:38px;cursor:pointer;align-items:center;justify-content:center;padding:0}
-  .burger span{display:block;width:18px;height:1.5px;background:var(--ink);position:relative}
-  .burger span::before,.burger span::after{content:"";position:absolute;left:0;width:18px;height:1.5px;background:var(--ink);transition:.2s}
-  .burger span::before{top:-5px}.burger span::after{top:5px}
-  .burger[aria-expanded="true"] span{background:transparent}
-  .burger[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
-  .burger[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+/* Portada */
+.portada{background:var(--azul);color:#fff}
+.barra{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;padding-block:24px;font-family:var(--sans)}
+.barra a{color:#fff;text-decoration:none}
+.barra a:hover{text-decoration:underline}
+.nombre{font-weight:700;font-size:1.1rem}
+.menu{display:flex;flex-wrap:wrap;gap:4px 24px;font-size:1rem}
+.apertura{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;padding-block:64px 96px}
+h1{font-size:clamp(2.6rem,5.4vw,4.5rem);line-height:1.01;letter-spacing:-.035em}
+.entrada{margin-top:28px;font-size:1.15rem;max-width:33em}
 
-  /* ---------- SECCIONES ---------- */
-  .sec{padding:84px 0;position:relative}
-  .sec--panel{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .head{max-width:680px;margin-bottom:44px}
-  .eyebrow{font-size:11.5px;letter-spacing:.17em;text-transform:uppercase;color:var(--accent);
-    font-weight:700;margin:0 0 14px;display:flex;align-items:center;gap:9px}
-  .eyebrow::before{content:"";width:22px;height:2px;background:currentColor;flex:none}
-  h2{font-size:clamp(1.62rem,3.2vw,2.2rem);line-height:1.16;letter-spacing:-.018em;font-weight:600;margin:0 0 16px}
-  .head p{color:var(--muted);margin:0;font-size:1.03rem}
+/* Experimento */
+.experimento h2{font-size:1.4rem;line-height:1.25}
+.experimento>p{margin-top:10px;font-size:1rem;max-width:36em}
+.grafico{position:relative;height:270px;margin-top:22px;border-bottom:2px solid #fff}
+.grafico svg{position:absolute;inset:0;width:100%;height:100%}
+.umbral{position:absolute;left:50%;top:0;bottom:0;border-left:2px dashed rgba(255,255,255,.75)}
+.umbral span{position:absolute;left:10px;top:-4px;white-space:nowrap;font:500 .9rem/1.3 var(--sans)}
+.dato{position:absolute;bottom:-7px;width:12px;height:12px;margin-left:-6px;border-radius:50%;
+  background:#fff;border:2px solid var(--azul)}
+.real{position:absolute;top:34px;bottom:0;border-left:4px solid #fff}
+.eje{display:flex;justify-content:space-between;margin-top:10px;font:400 .9rem/1.3 var(--sans)}
+.lectura{margin-top:18px;min-height:3.3em;font:500 1.08rem/1.5 var(--sans)}
+.controles{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.portada .boton{background:transparent;border-color:#fff;color:#fff}
+.portada .boton:hover{background:var(--azul-hondo)}
+.portada .boton.fuerte{background:var(--amarillo);border-color:var(--amarillo);color:var(--tinta)}
+.portada .boton.fuerte:hover{background:#ffd65f}
+.boton:disabled{opacity:.5;cursor:not-allowed}
 
-  /* ---------- HERO ---------- */
-  .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);
-    background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
-    background-size:44px 44px;background-position:center}
-  .hero .mesh{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;opacity:.5}
-  .hero::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:1;
-    background:radial-gradient(ellipse at 38% 46%,transparent 20%,var(--paper) 86%)}
-  .hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:54px;align-items:center;padding:78px 0}
-  h1{font-size:clamp(1.95rem,4.2vw,3.1rem);line-height:1.08;letter-spacing:-.025em;font-weight:600;margin:0 0 22px}
-  h1 .mark{background:linear-gradient(transparent 56%,var(--accent-soft) 56%);padding:0 3px}
-  .lede{font-size:1.08rem;color:var(--muted);max-width:530px;margin:0}
-  .lede + .lede{margin-top:14px}
-  .lede b{color:var(--ink);font-weight:600}
-  .cta-row{display:flex;flex-wrap:wrap;gap:13px;margin-top:28px}
-  .btn{display:inline-flex;align-items:center;gap:9px;font-size:15px;font-weight:600;
-    padding:12px 21px;border-radius:9px;cursor:pointer;border:1.5px solid var(--ink);
-    transition:transform .14s,box-shadow .14s,background .14s,color .14s;text-decoration:none}
-  .btn:hover{text-decoration:none;transform:translateY(-2px)}
-  .btn-primary{background:var(--ink);color:#fff}
-  .btn-primary:hover{box-shadow:0 10px 26px rgba(23,23,46,.22)}
-  .btn-ghost{background:transparent;color:var(--ink)}
-  .btn-ghost:hover{background:var(--ink);color:#fff}
-  .btn .ar{transition:transform .14s}
-  .btn:hover .ar{transform:translateX(3px)}
-  .proof{margin-top:30px;display:flex;flex-wrap:wrap;gap:8px 10px}
-  .chip{font-size:11.5px;color:var(--ink);border:1px solid var(--line-2);
-    border-radius:100px;padding:5px 12px;white-space:nowrap}
-  .chip.on{border-color:var(--accent);color:var(--accent)}
+/* Secciones */
+.bloque{padding-block:112px}
+.bloque+.bloque{padding-top:0}
+.dos{display:grid;grid-template-columns:4fr 7fr;gap:72px}
+.intro{margin-top:20px;color:var(--gris);max-width:32em}
+.preguntas{list-style:none;padding:0}
+.preguntas li+li{margin-top:44px}
+.preguntas h3{font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.15}
+.preguntas p{margin-top:10px;max-width:37em}
+.sub{margin-top:72px}
+.registro{list-style:none;padding:0;margin-top:20px}
+.registro li{display:grid;grid-template-columns:150px 1fr;gap:24px;padding-block:18px;border-top:1px solid var(--linea)}
+.registro time,.registro .cuando{font:500 1rem/1.6 var(--sans);color:var(--gris)}
+.registro b{font:600 1.1rem/1.4 var(--sans)}
+.registro p{color:var(--gris);font-size:1rem}
+.perfiles{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:24px;font-family:var(--sans)}
 
-  .portrait{position:relative;justify-self:center;width:100%;max-width:360px;margin:0}
-  .portrait .frame{position:relative;border-radius:16px;overflow:hidden;
-    box-shadow:0 20px 54px -22px rgba(23,23,46,.4);border:1px solid var(--line);background:var(--line)}
-  .portrait img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 14%}
-  .portrait .frame::after{content:"";position:absolute;inset:0;pointer-events:none;
-    background:linear-gradient(180deg,transparent 54%,rgba(23,23,46,.13) 100%)}
-  .portrait .bracket{position:absolute;top:-9px;left:-9px;width:44px;height:44px;
-    border-top:3px solid var(--accent);border-left:3px solid var(--accent);border-radius:5px 0 0 0}
-  .cap{margin-top:15px;font-size:11.5px;color:var(--muted);line-height:1.55}
-  .cap b{color:var(--ink)}
+/* Charlas */
+.charlas{background:var(--niebla)}
+.charlas details{border-top:2px solid var(--tinta)}
+.charlas details:last-of-type{border-bottom:2px solid var(--tinta)}
+.charlas summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:24px;
+  padding-block:22px;font:600 clamp(1.25rem,2.2vw,1.6rem)/1.2 var(--sans);letter-spacing:-.015em}
+.charlas summary::-webkit-details-marker{display:none}
+.charlas summary::after{content:"+";font-weight:400;font-size:1.8rem;line-height:.8}
+.charlas details[open] summary::after{content:"\2212"}
+.charlas details p{max-width:37em;padding-bottom:14px}
+.charlas details p:last-child{padding-bottom:26px;color:var(--gris)}
+.charlas .boton{margin-top:32px}
+.charlas .registro li{border-color:#b5c1dd}
 
-  /* ---------- BANDA ---------- */
-  .band{border-bottom:1px solid var(--line);background:var(--panel);padding:18px 0}
-  .band-inner{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;
-    font-family:"Space Mono",monospace;font-size:11.5px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
-  .band-inner b{color:var(--ink);font-weight:700}
-  .band-inner .d{color:var(--accent)}
+/* Docencia */
+.aulas{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.aulas p{margin-top:10px}
+.docencia{padding-top:112px!important}
 
-  /* ---------- ENFOQUE ---------- */
-  .steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1.5px solid var(--ink)}
-  .step{padding:24px 22px 26px;border-right:1px solid var(--line);position:relative;transition:background .2s}
-  .step:last-child{border-right:0}
-  .step:hover{background:var(--panel)}
-  .step::before{content:"";position:absolute;top:-1.5px;left:0;height:1.5px;width:0;background:var(--accent);transition:width .35s ease}
-  .step:hover::before{width:100%}
-  .step-n{font-size:11px;color:var(--accent);font-weight:700;letter-spacing:.1em}
-  .step h3{font-size:1.08rem;margin:11px 0 9px;letter-spacing:-.012em;font-weight:600}
-  .step p{margin:0;font-size:.93rem;color:var(--muted)}
+/* Trayectoria */
+.trayecto{display:grid;grid-template-columns:5fr 7fr;gap:72px;align-items:center}
+.trayecto img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 14%}
+.trayecto p{margin-top:20px;max-width:36em}
+.trayecto .boton{margin-top:30px}
 
-  /* ---------- TRABAJO ---------- */
-  .cases{display:grid;gap:18px}
-  .case{display:grid;grid-template-columns:112px 1fr 180px;gap:26px;align-items:start;
-    background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:26px 28px;
-    transition:border-color .18s,transform .18s,box-shadow .18s}
-  .case:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 12px 30px -18px rgba(23,23,46,.4)}
-  .kicker{font-size:10.5px;text-transform:uppercase;letter-spacing:.11em;color:var(--muted);line-height:1.5}
-  .kicker b{display:block;color:var(--accent);font-weight:700;margin-bottom:3px}
-  .case h3{font-size:1.12rem;margin:0 0 12px;font-weight:600;letter-spacing:-.012em}
-  .case dl{margin:0;display:grid;gap:9px}
-  .case dt{font-family:"Space Mono",monospace;font-size:10px;text-transform:uppercase;
-    letter-spacing:.1em;color:var(--muted);margin-bottom:1px}
-  .case dd{margin:0;font-size:.95rem;color:var(--muted)}
-  .outcome{border-left:2px solid var(--line);padding-left:20px}
-  .num{font-size:2.4rem;font-weight:700;letter-spacing:-.03em;line-height:1;color:var(--accent)}
-  .outcome p{margin:9px 0 0;font-size:.87rem;color:var(--muted);line-height:1.5}
-  .strip{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:32px;padding-top:28px;border-top:1px solid var(--line)}
-  .strip .num{font-size:1.85rem;color:var(--ink)}
-  .strip .num em{font-style:normal;color:var(--accent)}
-  .strip p{margin:8px 0 0;font-size:.86rem;color:var(--muted);font-family:"Space Mono",monospace;line-height:1.55}
-  .note{margin-top:28px;font-size:11.5px;color:var(--muted);max-width:620px;line-height:1.7}
+/* Contacto */
+.contacto{background:var(--amarillo);padding-block:96px}
+.motivos{list-style:none;padding:0}
+.motivos a{display:block;padding-block:20px;border-top:2px solid var(--tinta);color:var(--tinta);
+  text-decoration:none;font:600 clamp(1.35rem,2.8vw,2rem)/1.2 var(--sans);letter-spacing:-.02em}
+.motivos li:last-child a{border-bottom:2px solid var(--tinta)}
+.motivos a:hover{text-decoration:underline}
+.contacto .intro{color:var(--tinta)}
+.contacto .intro a{color:var(--tinta)}
+footer{padding-block:28px;font:400 .95rem/1.5 var(--sans);color:var(--gris)}
+footer .ancho{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
 
-  /* ---------- CLASES ---------- */
-  .cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-  .card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;padding:24px;
-    background:var(--paper);color:var(--ink);transition:border-color .18s,transform .18s}
-  a.card:hover{border-color:var(--accent);transform:translateY(-3px);text-decoration:none}
-  .card .k{font-family:"Space Mono",monospace;font-size:10.5px;color:var(--accent);
-    text-transform:uppercase;letter-spacing:.11em}
-  .card h3{font-size:1rem;margin:9px 0 8px;font-weight:600;letter-spacing:-.012em}
-  .card p{color:var(--muted);font-size:.91rem;margin:0}
-  .card .go{margin-top:auto;padding-top:16px;font-family:"Space Mono",monospace;font-size:10.5px;
-    letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
-
-  /* ---------- PERFIL (oscuro) ---------- */
-  #perfil{background:var(--ink);color:#e9e9f2}
-  #perfil .eyebrow{color:#dda94f}
-  #perfil h2{color:#fff}
-  .bio{color:#c4c4d8;max-width:640px;margin:0;font-size:1.04rem}
-  .bio + .bio{margin-top:16px}
-  .prof-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:start}
-  .tl{list-style:none;margin:0;padding:0;border-left:1px solid rgba(255,255,255,.18)}
-  .tl li{position:relative;padding:0 0 22px 24px}
-  .tl li::before{content:"";position:absolute;left:-4.5px;top:8px;width:8px;height:8px;border-radius:50%;background:#dda94f}
-  .tl .y{font-family:"Space Mono",monospace;font-size:10.5px;letter-spacing:.1em;color:#9a9ab4;text-transform:uppercase}
-  .tl .t{display:block;font-family:"Space Grotesk",sans-serif;font-weight:600;font-size:.97rem;color:#fff;margin-top:4px}
-  .tl .s{display:block;font-size:.89rem;color:#b0b0c8;margin-top:3px}
-  .quote{border-left:3px solid #dda94f;padding:6px 0 6px 24px;max-width:700px;margin-top:40px}
-  .quote p{font-size:1.36rem;line-height:1.32;color:#fff;font-weight:500;margin:0;
-    letter-spacing:-.015em;font-family:"Space Grotesk",sans-serif}
-  .stack-wrap{margin-top:38px;padding-top:24px;border-top:1px solid rgba(255,255,255,.14)}
-  .stack-wrap h4{margin:0 0 13px;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;
-    color:#9a9ab4;font-family:"Space Mono",monospace;font-weight:400}
-  .stack{display:flex;flex-wrap:wrap;gap:7px}
-  .stack span{font-size:11.5px;border:1px solid rgba(255,255,255,.22);border-radius:100px;padding:5px 12px;color:#d7d7e6}
-
-  /* ---------- CONTACTO ---------- */
-  #contacto .head{max-width:620px}
-  .avail{display:inline-flex;align-items:center;gap:9px;font-family:"Space Mono",monospace;
-    font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);
-    border:1px solid var(--line-2);border-radius:100px;padding:6px 14px;margin-bottom:22px}
-  .avail .dot{width:7px;height:7px;border-radius:50%;background:#2f9e63;flex:none}
-  .contact-links{display:flex;gap:13px;flex-wrap:wrap;margin-top:26px}
-
-  /* ---------- FOOTER ---------- */
-  footer.foot{border-top:1px solid var(--line);padding:32px 0;font-size:12.5px;color:var(--muted)}
-  .foot-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
-  .foot .mono{font-family:"Space Mono",monospace}
-  .foot a{color:var(--muted)}
-
-  /* ---------- REVEAL ---------- */
-  .rv{opacity:0;transform:translateY(16px);transition:opacity .6s cubic-bezier(.2,.7,.2,1),transform .6s cubic-bezier(.2,.7,.2,1)}
-  .rv.in{opacity:1;transform:none}
-  .rv.d1{transition-delay:.06s}.rv.d2{transition-delay:.14s}.rv.d3{transition-delay:.22s}
-  .rv.d4{transition-delay:.3s}.rv.d5{transition-delay:.38s}
-
-  /* ---------- RESPONSIVE ---------- */
-  @media(max-width:980px){
-    .steps{grid-template-columns:1fr 1fr}
-    .step{border-bottom:1px solid var(--line)}
-    .step:nth-child(2){border-right:0}
-    .prof-grid{grid-template-columns:1fr;gap:32px}
-    .case{grid-template-columns:1fr;gap:18px}
-    .outcome{border-left:0;border-top:1px solid var(--line);padding:16px 0 0}
-    .cards3{grid-template-columns:1fr 1fr}
-  }
-  @media(max-width:860px){
-    .hero-grid{grid-template-columns:1fr;gap:36px;padding:50px 0 60px}
-    .portrait{order:-1;max-width:280px;justify-self:start}
-    nav ul{position:fixed;inset:64px 0 auto;flex-direction:column;align-items:stretch;gap:0;
-      background:var(--paper);border-bottom:1px solid var(--line);padding:8px 24px 20px;
-      display:none;box-shadow:0 18px 30px -20px rgba(23,23,46,.4)}
-    nav ul.open{display:flex}
-    nav li{border-bottom:1px solid var(--line)}
-    nav a{display:block;padding:14px 0;font-size:16px}
-    nav a::after{display:none}
-    .burger{display:flex}
-    .sec{padding:58px 0}
-    .cards3,.strip{grid-template-columns:1fr}
-    .quote p{font-size:1.18rem}
-  }
-  @media(max-width:560px){
-    body{font-size:17px}
-    .steps{grid-template-columns:1fr}
-    .step{border-right:0}
-  }
-  @media(prefers-reduced-motion:reduce){
-    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-    .rv{opacity:1;transform:none}
-  }
-  @media print{
-    header.nav,.hero .mesh,.burger{display:none}
-    body{background:#fff;font-size:11pt}
-    .sec{padding:18px 0;break-inside:avoid}
-  }
+@media(max-width:900px){
+  .apertura,.dos,.trayecto{grid-template-columns:1fr;gap:44px}
+  .apertura{padding-block:36px 64px}
+  .bloque{padding-block:72px}
+  .docencia{padding-top:72px!important}
+  .contacto{padding-block:72px}
+  .trayecto figure{max-width:420px}
+}
+@media(max-width:600px){
+  body{font-size:17px}
+  .aulas{grid-template-columns:1fr;gap:32px}
+  .registro li{grid-template-columns:1fr;gap:2px}
+  .grafico{height:220px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
 
-<a class="skip" href="#main">Saltar al contenido</a>
-
-<header class="nav">
-  <div class="wrap nav-inner">
-    <a class="brand" href="#top">Gerardo Dos Ramos<span class="dot">.</span>
-      <small>Data &amp; Analytics</small></a>
-    <nav aria-label="Principal">
-      <button class="burger" id="burger" aria-expanded="false" aria-controls="navlist" aria-label="Abrir menú">
-        <span></span>
-      </button>
-      <ul id="navlist">
-        <li><a href="#enfoque">Enfoque</a></li>
-        <li><a href="#trabajo">Trabajo</a></li>
-        <li><a href="#academia">Academia</a></li>
-        <li><a href="#perfil">Perfil</a></li>
-        <li><a href="#contacto">Contacto</a></li>
-      </ul>
+<header class="portada">
+  <div class="ancho barra">
+    <a class="nombre" href="/">Gerardo Dos Ramos</a>
+    <nav class="menu" aria-label="Principal">
+      <a href="#investigacion">Investigación</a>
+      <a href="#charlas">Charlas</a>
+      <a href="#docencia">Docencia</a>
+      <a href="#trayectoria">Trayectoria</a>
+      <a href="#contacto">Contacto</a>
     </nav>
+  </div>
+
+  <div class="ancho apertura">
+    <div>
+      <h1>Estudio cómo decidir cuando los datos no alcanzan.</h1>
+      <p class="entrada">Soy doctorando en Ciencia de Datos, profesor universitario y Data &amp; Analytics Manager en Santiago de Chile. Investigo, enseño y aplico lo mismo: cuánta evidencia necesita una buena decisión.</p>
+    </div>
+
+    <section class="experimento" aria-labelledby="exp-titulo">
+      <h2 id="exp-titulo">Haz la prueba: ¿repones este producto?</h2>
+      <p>Conviene reponer si vende más de 50 unidades por semana. No conoces la venta real, pero puedes observar semanas antes de decidir.</p>
+      <div class="grafico" id="grafico" aria-hidden="true">
+        <svg viewBox="0 0 1000 270" preserveAspectRatio="none">
+          <path id="curva" fill="#8f9cf0"></path>
+          <path id="curva-si" fill="#ffc72e"></path>
+        </svg>
+        <div class="umbral"><span>Conviene reponer</span></div>
+        <div id="datos"></div>
+        <div class="real" id="real" hidden></div>
+      </div>
+      <div class="eje" aria-hidden="true"><span>0</span><span>25</span><span>50</span><span>75</span><span>100 unidades</span></div>
+      <p class="lectura" id="lectura" aria-live="polite"></p>
+      <div class="controles">
+        <button class="boton fuerte" id="observar" type="button">Observar una semana</button>
+        <button class="boton" id="si" type="button">Reponer</button>
+        <button class="boton" id="no" type="button">No reponer</button>
+        <button class="boton fuerte" id="otra" type="button" hidden>Probar con otro producto</button>
+      </div>
+    </section>
   </div>
 </header>
 
-<main id="main">
+<main id="contenido">
 
-<!-- ======================= HERO ======================= -->
-<section class="hero" id="top">
-  <svg class="mesh" aria-hidden="true" preserveAspectRatio="xMidYMid slice" viewBox="0 0 1200 620"></svg>
-  <div class="wrap hero-grid">
+<section class="bloque" id="investigacion">
+  <div class="ancho">
+    <div class="dos">
+      <div>
+        <h2>Las preguntas que investigo</h2>
+        <p class="intro">Nacen de la práctica: las encontré trabajando con empresas y las estudio con método académico.</p>
+      </div>
+      <ul class="preguntas">
+        <li>
+          <h3>¿Cuánta evidencia basta para decidir?</h3>
+          <p>Esperar más datos también tiene un costo. Me interesa el punto en que una observación adicional deja de cambiar la decisión.</p>
+        </li>
+        <li>
+          <h3>¿Cuándo un modelo complejo supera a una regla simple?</h3>
+          <p>Machine learning aplicado al pronóstico de demanda, comparado siempre con la alternativa más sencilla que podría funcionar.</p>
+        </li>
+        <li>
+          <h3>¿Por qué un equipo ignora un buen pronóstico?</h3>
+          <p>Un modelo solo sirve si alguien actúa con él. Estudio qué hace que las personas confíen en un resultado, lo usen o lo descarten.</p>
+        </li>
+      </ul>
+    </div>
+    <div class="sub" id="caja-publicaciones" hidden>
+      <h3>Publicaciones</h3>
+      <ul class="registro" id="publicaciones"></ul>
+    </div>
+    <div class="perfiles" id="perfiles" hidden></div>
+    <div class="sub" id="caja-notas" hidden>
+      <h3>Notas y ensayos</h3>
+      <ul class="registro" id="notas"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="bloque charlas" id="charlas">
+  <div class="ancho">
+    <div class="dos">
+      <div>
+        <h2>Charlas para congresos, universidades y empresas</h2>
+        <p class="intro">Adapto cada una al público y al tiempo disponible.</p>
+        <a class="boton" href="mailto:2ramosmanuel@gmail.com?subject=Invitaci%C3%B3n%20a%20una%20charla&body=Evento%3A%0AFecha%20y%20lugar%3A%0AP%C3%BAblico%3A%0ATema%20de%20inter%C3%A9s%3A">Invitarme a un evento</a>
+      </div>
+      <div>
+        <details open>
+          <summary>Decidir a ciegas teniendo todos los datos</summary>
+          <p>Muchas organizaciones acumulan tableros y siguen decidiendo por intuición. Un método para empezar por la decisión y pedir solo los datos que pueden cambiarla.</p>
+          <p>Para equipos directivos y público general.</p>
+        </details>
+        <details>
+          <summary>La IA responde. ¿Quién hace las preguntas?</summary>
+          <p>Qué parte del trabajo analítico conviene delegar en la inteligencia artificial y qué criterio sigue siendo responsabilidad de las personas.</p>
+          <p>Para universidades, congresos y equipos profesionales.</p>
+        </details>
+        <details>
+          <summary>Del modelo a la tienda</summary>
+          <p>Lo que ocurre entre un buen resultado en Python y una persona que lo usa un lunes por la mañana. Lecciones de proyectos en retail y consumo masivo.</p>
+          <p>Para estudiantes y profesionales de datos.</p>
+        </details>
+      </div>
+    </div>
+    <div class="sub" id="caja-proximos" hidden>
+      <h3>Próximos eventos</h3>
+      <ul class="registro" id="proximos"></ul>
+    </div>
+    <div class="sub" id="caja-anteriores" hidden>
+      <h3>Participaciones anteriores</h3>
+      <ul class="registro" id="anteriores"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="bloque docencia" id="docencia">
+  <div class="ancho">
+    <div class="dos">
+      <h2>Enseño a hacer mejores preguntas con datos</h2>
+      <div class="aulas">
+        <div>
+          <h3>En la universidad</h3>
+          <p>Soy profesor de asignaturas de pregrado y postgrado en ingeniería y ciencias.</p>
+        </div>
+        <div>
+          <h3>En las empresas</h3>
+          <p>Entreno a equipos comerciales y de operaciones para que lean datos con criterio y los usen en su trabajo diario.</p>
+        </div>
+      </div>
+    </div>
+    <div class="sub" id="caja-cursos" hidden>
+      <h3>Cursos</h3>
+      <ul class="registro" id="cursos"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="bloque" id="trayectoria">
+  <div class="ancho trayecto">
+    <figure><img src="assets/gerardo.jpg" width="740" height="925" loading="lazy" alt="Retrato de Gerardo Dos Ramos"></figure>
     <div>
-      <p class="eyebrow rv d1">Data &amp; Analytics · BI · Machine Learning · IA</p>
-      <h1 class="rv d2">Las empresas ya tienen los datos que necesitan. Aun así, <span class="mark">deciden a ciegas</span>.</h1>
-      <p class="lede rv d3">La unidad de valor de los datos no es el tablero ni el modelo: es la <b>decisión</b>. La trabajo como un sistema —decisión, evidencia, modelo y acción— donde cada dato existe para reducir la incertidumbre del paso siguiente.</p>
-      <p class="lede rv d3">Esta página es una muestra de cómo lo hago.</p>
-      <div class="cta-row rv d4">
-        <a href="#trabajo" class="btn btn-primary">Ver el trabajo <span class="ar" aria-hidden="true">→</span></a>
-        <a href="#perfil" class="btn btn-ghost">Sobre mí</a>
-      </div>
-      <div class="proof rv d5">
-        <span class="chip on">15+ años en datos</span>
-        <span class="chip">7+ marcas líderes</span>
-        <span class="chip">Equipo de 5 analistas</span>
-        <span class="chip">Ph.D.(c) en Ciencia de Datos</span>
-      </div>
-    </div>
-
-    <figure class="portrait rv d3">
-      <div class="frame">
-        <span class="bracket" aria-hidden="true"></span>
-        <img src="assets/gerardo.jpg" width="740" height="925" loading="eager" decoding="async"
-             alt="Retrato de Gerardo Dos Ramos, Data &amp; Analytics Manager">
-      </div>
-      <figcaption class="cap"><b>Gerardo Dos Ramos</b> — Data &amp; Analytics Manager. Business Intelligence, machine learning y automatización con IA.</figcaption>
-    </figure>
-  </div>
-</section>
-
-<div class="band">
-  <div class="wrap band-inner">
-    <b>Industrias:</b>
-    <span>Retail</span><span class="d">/</span>
-    <span>Consumo masivo</span><span class="d">/</span>
-    <span>Pharma</span><span class="d">/</span>
-    <span>Food service</span><span class="d">/</span>
-    <span>Formación corporativa</span>
-  </div>
-</div>
-
-<!-- ======================= ENFOQUE ======================= -->
-<section class="sec" id="enfoque">
-  <div class="wrap">
-    <div class="head rv">
-      <p class="eyebrow">Enfoque</p>
-      <h2>Empiezo por el final: la decisión.</h2>
-      <p>Uso un marco simple de decisión con base en datos: decisión → evidencia → modelo → acción. No es una secuencia de moda, sino una forma de ordenar el problema — cada etapa existe para reducir la incertidumbre de la anterior, y ninguna se justifica sin la primera.</p>
-    </div>
-
-    <div class="steps rv d1">
-      <div class="step">
-        <div class="step-n">01</div>
-        <h3>Decisión</h3>
-        <p>El punto de partida: qué se decide, quién y con qué frecuencia. Toda la cadena se dimensiona desde esta pregunta; sin una decisión concreta, no hay problema que modelar.</p>
-      </div>
-      <div class="step">
-        <div class="step-n">02</div>
-        <h3>Evidencia</h3>
-        <p>Qué se sabe y qué no. Se levanta la información disponible, su calidad y la incertidumbre que rodea la decisión — el punto de partida real, no el ideal.</p>
-      </div>
-      <div class="step">
-        <div class="step-n">03</div>
-        <h3>Modelo</h3>
-        <p>La representación mínima que convierte esa evidencia en una respuesta accionable: un indicador, un modelo estadístico o una regla. Complejidad solo cuando reduce incertidumbre de forma medible.</p>
-      </div>
-      <div class="step">
-        <div class="step-n">04</div>
-        <h3>Acción</h3>
-        <p>La decisión tomada y su seguimiento. Se cierra el ciclo verificando si el modelo cambió la acción y con qué resultado — la única prueba de que el análisis sirvió.</p>
-      </div>
+      <h2>Quince años llevando datos a la práctica</h2>
+      <p>Hoy soy Data &amp; Analytics Manager y dirijo un equipo de cinco analistas. Antes y en paralelo he trabajado en consultoría y operaciones para más de siete marcas líderes en Chile.</p>
+      <p>Mi experiencia abarca retail, consumo masivo, industria farmacéutica, food service y formación corporativa, con proyectos de business intelligence, machine learning y automatización con IA.</p>
+      <a class="boton" href="https://www.linkedin.com/in/gerardo2ramos/" target="_blank" rel="noopener">Ver mi trayectoria en LinkedIn</a>
     </div>
   </div>
 </section>
 
-<!-- ======================= TRABAJO ======================= -->
-<section class="sec sec--panel" id="trabajo">
-  <div class="wrap">
-    <div class="head rv">
-      <p class="eyebrow">Trabajo</p>
-      <h2>Tres proyectos, con la historia completa.</h2>
-      <p>Un porcentaje suelto no dice nada: lo que importa es qué estaba roto, qué se cambió y por qué el número se movió. Estos son proyectos que dirigí junto a mi equipo.</p>
+<section class="contacto" id="contacto">
+  <div class="ancho dos">
+    <div>
+      <h2>Conversemos</h2>
+      <p class="intro">Elige un motivo y se abrirá un correo. También puedes escribirme directamente a <a href="mailto:2ramosmanuel@gmail.com">2ramosmanuel@gmail.com</a>.</p>
     </div>
-
-    <div class="cases">
-      <!-- EDITA: ajusta el contexto y la intervención al detalle real de cada proyecto -->
-      <article class="case rv d1">
-        <div class="kicker"><b>01</b>Formación corporativa · Retail</div>
-        <div>
-          <h3>El programa de formación se medía por asistencia, no por venta.</h3>
-          <dl>
-            <dt>Situación</dt>
-            <dd>Un programa con buena cobertura y buenos indicadores internos, pero sin evidencia de impacto en el negocio. Nadie podía responder si servía.</dd>
-            <dt>Qué hice</dt>
-            <dd>Rediseñé los indicadores comerciales: conecté la data de formación con la de venta por punto y período, y reemplacé métricas de actividad por métricas de resultado.</dd>
-          </dl>
-        </div>
-        <div class="outcome">
-          <div class="num">+7%</div>
-          <p>Ventas interanuales tras el rediseño de indicadores.</p>
-        </div>
-      </article>
-
-      <article class="case rv d1">
-        <div class="kicker"><b>02</b>Retail · 130 tiendas</div>
-        <div>
-          <h3>Los errores operativos se veían a fin de mes, cuando ya eran costo.</h3>
-          <dl>
-            <dt>Situación</dt>
-            <dd>Una red de 130 tiendas con errores dispersos y alta rotación de operadores nuevos. La información llegaba tarde y agregada, sin permitir actuar sobre la tienda concreta.</dd>
-            <dt>Qué hice</dt>
-            <dd>Construí el seguimiento por tienda y por operador, con alertas tempranas centradas en los primeros meses, y formé a las jefaturas para usarlo semanalmente.</dd>
-          </dl>
-        </div>
-        <div class="outcome">
-          <div class="num">−20%</div>
-          <p>Errores operativos, con −10% de rotación de operadores nuevos.</p>
-        </div>
-      </article>
-
-      <article class="case rv d1">
-        <div class="kicker"><b>03</b>Consumo masivo · Abastecimiento</div>
-        <div>
-          <h3>El pronóstico de demanda vivía en una planilla y en la intuición del equipo.</h3>
-          <dl>
-            <dt>Situación</dt>
-            <dd>Proyecciones por promedios históricos que no capturaban estacionalidad ni promociones, con el costo clásico: quiebres de stock por un lado, sobrestock por el otro.</dd>
-            <dt>Qué hice</dt>
-            <dd>Desarrollé modelos predictivos en Python integrando estacionalidad, promociones y variables externas, y los dejé operando dentro del proceso de planificación existente.</dd>
-          </dl>
-        </div>
-        <div class="outcome">
-          <div class="num">+25%</div>
-          <p>Precisión del pronóstico respecto del método anterior.</p>
-        </div>
-      </article>
-    </div>
-
-    <div class="strip rv d2">
-      <div>
-        <div class="num"><em>−30%</em></div>
-        <p>Tiempo de reporting ejecutivo, automatizando con Power BI</p>
-      </div>
-      <div>
-        <div class="num"><em>+18%</em></div>
-        <p>Eficiencia con modelos predictivos en una solución BI para 5.000+ empleados</p>
-      </div>
-      <div>
-        <div class="num"><em>7+</em></div>
-        <p>Marcas líderes en Chile a lo largo de 15+ años</p>
-      </div>
-    </div>
-
+    <ul class="motivos">
+      <li><a href="mailto:2ramosmanuel@gmail.com?subject=Invitaci%C3%B3n%20a%20una%20charla">Invitarme a una charla o clase</a></li>
+      <li><a href="mailto:2ramosmanuel@gmail.com?subject=Colaboraci%C3%B3n%20en%20investigaci%C3%B3n">Colaborar en una investigación</a></li>
+      <li><a href="mailto:2ramosmanuel@gmail.com?subject=Formaci%C3%B3n%20para%20un%20equipo">Formar a un equipo</a></li>
+    </ul>
   </div>
 </section>
-
-<!-- ======================= ACADEMIA ======================= -->
-<section class="sec" id="academia">
-  <div class="wrap">
-    <div class="head rv">
-      <p class="eyebrow">Investigación · Docencia · Formación</p>
-      <h2>También investigo y enseño.</h2>
-      <p>Fuera de los proyectos con empresas, dedico parte de mi tiempo a la investigación, a la docencia universitaria y a la formación de equipos.</p>
-    </div>
-    <div class="cards3">
-      <div class="card rv d1">
-        <div class="k">Investigación</div>
-        <h3>Investigación</h3>
-        <p>Me mantengo activo en investigación en ciencia de datos y machine learning, cerca de lo que se está desarrollando hoy en el área.</p>
-      </div>
-      <div class="card rv d2">
-        <div class="k">Docencia</div>
-        <h3>Clases universitarias</h3>
-        <p>Profesor de diversas asignaturas de pregrado y postgrado en ingeniería y ciencias.</p>
-      </div>
-      <div class="card rv d3">
-        <div class="k">Formación</div>
-        <h3>Entrenamientos corporativos</h3>
-        <p>Entreno a equipos comerciales y de operaciones dentro de las empresas, para que aprendan a leer datos y a hacer mejores preguntas con ellos.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ======================= PERFIL ======================= -->
-<section class="sec" id="perfil">
-  <div class="wrap">
-    <div class="prof-grid">
-      <div>
-        <div class="head rv" style="margin-bottom:28px">
-          <p class="eyebrow">Perfil</p>
-          <h2>Data &amp; Analytics Manager.</h2>
-        </div>
-        <p class="bio rv d1">Soy Gerardo Dos Ramos, consultor en datos con más de quince años de experiencia entre la operación, la consultoría y la academia. Esa amplitud es lo que traigo a cada proyecto.</p>
-        <p class="bio rv d2">Mi trabajo es convertir preguntas de negocio en indicadores, modelos y automatizaciones que cambian una decisión concreta — y reconocer cuándo la solución más simple es la correcta.</p>
-
-        <div class="quote rv d3">
-          <p>La IA amplifica a quien hace las preguntas correctas. Mi ventaja no es competir con ella — es dirigirla.</p>
-        </div>
-
-        <div class="stack-wrap rv d4">
-          <h4>Herramientas de trabajo</h4>
-          <div class="stack">
-            <span>Python</span><span>SQL</span><span>Power BI</span><span>Tableau</span>
-            <span>scikit-learn</span><span>TensorFlow</span><span>AWS</span><span>Docker</span>
-            <span>n8n</span><span>Apps Script</span><span>LLMs</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="rv d2">
-        <ul class="tl">
-          <!-- EDITA: ajusta años y cargos a tu trayectoria real -->
-          <li>
-            <span class="y">Hoy</span>
-            <span class="t">Data &amp; Analytics Manager</span>
-            <span class="s">Dirección de la práctica de datos y de un equipo de cinco analistas.</span>
-          </li>
-          <li>
-            <span class="y">En curso</span>
-            <span class="t">Ph.D.(c) en Ciencia de Datos</span>
-            <span class="s">Doctorado en curso, en paralelo al trabajo.</span>
-          </li>
-          <li>
-            <span class="y">15+ años</span>
-            <span class="t">Consultoría y operaciones</span>
-            <span class="s">BI, machine learning e ingeniería de datos para 7+ marcas líderes en Chile.</span>
-          </li>
-          <li>
-            <span class="y">En paralelo</span>
-            <span class="t">Docencia</span>
-            <span class="s">Formación de analistas y de equipos comerciales dentro de las empresas.</span>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ======================= CONTACTO ======================= -->
-<section class="sec sec--panel" id="contacto">
-  <div class="wrap">
-    <div class="head rv" style="margin-bottom:0">
-      <span class="avail"><span class="dot" aria-hidden="true"></span>Abierto a conversar</span>
-      <h2>Si algo de esto te sirve, escríbeme.</h2>
-      <p>Un proyecto, una duda o simplemente ganas de conversar sobre datos: escríbeme. Respondo yo.</p>
-      <div class="contact-links rv d1">
-        <a href="mailto:2ramosmanuel@gmail.com" class="btn btn-primary">2ramosmanuel@gmail.com</a>
-        <a href="https://www.linkedin.com/in/gerardo2ramos/" class="btn btn-ghost" target="_blank" rel="noopener">LinkedIn</a>
-      </div>
-    </div>
-  </div>
-</section>
-
 </main>
 
-<footer class="foot">
-  <div class="wrap foot-inner">
-    <span class="mono">gerardodosramos.com</span>
-    <span>Data &amp; Analytics · BI, ML e IA — Santiago, Chile</span>
-    <span class="mono">© <span id="yr">2026</span> Gerardo Dos Ramos</span>
-  </div>
-</footer>
+<footer><div class="ancho"><span>© <span id="anio">2026</span> Gerardo Dos Ramos</span><span>Santiago, Chile</span></div></footer>
 
 <script type="application/ld+json">
 {
-  "@context":"https://schema.org",
-  "@type":"Person",
-  "name":"Gerardo Dos Ramos",
-  "jobTitle":"Data & Analytics Manager",
-  "description":"Data & Analytics Manager con más de 15 años en business intelligence, machine learning y automatización con IA.",
+  "@context":"https://schema.org","@type":"Person",
+  "name":"Gerardo Dos Ramos","jobTitle":"Data & Analytics Manager",
+  "description":"Doctorando en Ciencia de Datos, profesor universitario y Data & Analytics Manager.",
   "url":"https://gerardodosramos.com/",
   "image":"https://gerardodosramos.com/assets/gerardo.jpg",
   "email":"mailto:2ramosmanuel@gmail.com",
   "sameAs":["https://www.linkedin.com/in/gerardo2ramos/"],
-  "knowsAbout":["Business Intelligence","Machine Learning","Power BI","Python","SQL","Automatización con IA","Ingeniería de datos","Formación corporativa"],
-  "knowsLanguage":["es","en"],
-  "address":{"@type":"PostalAddress","addressCountry":"CL"}
+  "knowsAbout":["Ciencia de datos","Toma de decisiones","Machine Learning","Pronóstico de demanda","Business Intelligence"],
+  "address":{"@type":"PostalAddress","addressLocality":"Santiago","addressCountry":"CL"}
 }
+</script>
+
+<script>
+/* =====================================================================
+   TU CONTENIDO: esto es lo único que editas para actualizar la web.
+   Copia un ejemplo, pégalo entre los corchetes [ ] y cambia los textos.
+   Las listas vacías no se muestran. "enlace" es opcional.
+   Los eventos pasan solos de "próximos" a "anteriores" según su fecha.
+   ===================================================================== */
+const CONTENIDO = {
+
+  // { fecha: "2027-05-14", titulo: "Nombre de la charla", detalle: "Congreso, ciudad", enlace: "https://..." },
+  eventos: [
+  ],
+
+  // { cuando: "2027", titulo: "Título del artículo", detalle: "Autores. Revista o congreso", enlace: "https://doi.org/..." },
+  publicaciones: [
+  ],
+
+  // { cuando: "Marzo 2027", titulo: "Título de la nota", detalle: "Una frase de resumen", enlace: "https://..." },
+  notas: [
+  ],
+
+  // { cuando: "2026", titulo: "Nombre de la asignatura", detalle: "Universidad, pregrado o postgrado" },
+  cursos: [
+  ],
+
+  // { nombre: "Google Scholar", enlace: "https://..." },
+  perfiles: [
+  ]
+};
 </script>
 
 <script>
 (function(){
   "use strict";
-  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const $ = id => document.getElementById(id);
+  $("anio").textContent = new Date().getFullYear();
 
-  var yr = document.getElementById("yr");
-  if (yr) yr.textContent = new Date().getFullYear();
-
-  /* menú móvil */
-  var burger = document.getElementById("burger"), list = document.getElementById("navlist");
-  if (burger && list){
-    burger.addEventListener("click", function(){
-      var open = list.classList.toggle("open");
-      burger.setAttribute("aria-expanded", open ? "true" : "false");
-      burger.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
-    });
-    list.addEventListener("click", function(e){
-      if (e.target.tagName === "A"){
-        list.classList.remove("open");
-        burger.setAttribute("aria-expanded","false");
+  /* ---------- Listas de contenido ---------- */
+  function crear(tag, texto){
+    const el = document.createElement(tag);
+    if (texto) el.textContent = texto;
+    return el;
+  }
+  function enlazar(texto, url){
+    const a = crear("a", texto);
+    a.href = url; a.target = "_blank"; a.rel = "noopener";
+    return a;
+  }
+  function pintar(id, lista){
+    if (!lista.length) return;
+    lista.forEach(item => {
+      const li = crear("li"), cuerpo = crear("div"), titulo = crear("b");
+      let cuando;
+      if (item.fecha){
+        cuando = crear("time", new Date(item.fecha + "T12:00:00")
+          .toLocaleDateString("es-CL", {day:"numeric", month:"short", year:"numeric"}));
+        cuando.dateTime = item.fecha;
+      } else {
+        cuando = crear("span", item.cuando);
+        cuando.className = "cuando";
       }
+      if (item.enlace) titulo.append(enlazar(item.titulo, item.enlace));
+      else titulo.textContent = item.titulo;
+      cuerpo.append(titulo);
+      if (item.detalle) cuerpo.append(crear("p", item.detalle));
+      li.append(cuando, cuerpo);
+      $(id).append(li);
     });
+    $("caja-" + id).hidden = false;
+  }
+  const inicioHoy = new Date(); inicioHoy.setHours(0,0,0,0);
+  const esFuturo = e => new Date(e.fecha + "T12:00:00") >= inicioHoy;
+  const porFecha = (a,b) => a.fecha.localeCompare(b.fecha);
+  pintar("proximos", CONTENIDO.eventos.filter(esFuturo).sort(porFecha));
+  pintar("anteriores", CONTENIDO.eventos.filter(e => !esFuturo(e)).sort(porFecha).reverse());
+  pintar("publicaciones", CONTENIDO.publicaciones);
+  pintar("notas", CONTENIDO.notas);
+  pintar("cursos", CONTENIDO.cursos);
+  if (CONTENIDO.perfiles.length){
+    CONTENIDO.perfiles.forEach(p => $("perfiles").append(enlazar(p.nombre, p.enlace)));
+    $("perfiles").hidden = false;
   }
 
-  /* reveal al hacer scroll */
-  var rvs = document.querySelectorAll(".rv");
-  if (reduce || !("IntersectionObserver" in window)){
-    Array.prototype.forEach.call(rvs, function(el){ el.classList.add("in"); });
-  } else {
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(en){
-        if (en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); }
-      });
-    }, {rootMargin:"0px 0px -8% 0px", threshold:0.08});
-    Array.prototype.forEach.call(rvs, function(el){ io.observe(el); });
-  }
+  /* ---------- Experimento: actualización bayesiana normal-normal ---------- */
+  const PREVIA = {m:50, s:16}, RUIDO = 14, UMBRAL = 50, MAXIMO = 12;
+  const quieto = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let real, obs, vista = {...PREVIA}, cuadro;
 
-  /* sección activa en el nav */
-  var links = Array.prototype.slice.call(document.querySelectorAll('nav ul a[href^="#"]'));
-  var secs  = links.map(function(a){ return document.querySelector(a.getAttribute("href")); });
-  function spy(){
-    var y = window.scrollY + 120, active = -1;
-    secs.forEach(function(s,i){ if (s && s.offsetTop <= y) active = i; });
-    if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 4) active = links.length - 1;
-    links.forEach(function(a,i){
-      if (i === active) a.setAttribute("aria-current","true"); else a.removeAttribute("aria-current");
-    });
+  function normal(m, s){
+    const u = 1 - Math.random(), v = Math.random();
+    return m + s * Math.sqrt(-2*Math.log(u)) * Math.cos(2*Math.PI*v);
   }
-  var ticking = false;
-  window.addEventListener("scroll", function(){
-    if (!ticking){ window.requestAnimationFrame(function(){ spy(); ticking = false; }); ticking = true; }
-  }, {passive:true});
-  spy();
-
-  /* malla de nodos del hero */
-  (function mesh(){
-    var svg = document.querySelector(".hero .mesh");
-    if (!svg) return;
-    var W = 1200, H = 620, seed = 7;
-    function rnd(){ seed = (seed * 1103515245 + 12345) % 2147483648; return seed / 2147483648; }
-    var nodes = [], i, j, parts = [];
-    for (i = 0; i < 26; i++) nodes.push({x: rnd()*W, y: rnd()*H, r: 1.5 + rnd()*2.4});
-    for (i = 0; i < nodes.length; i++){
-      for (j = i+1; j < nodes.length; j++){
-        var dx = nodes[i].x-nodes[j].x, dy = nodes[i].y-nodes[j].y;
-        var d = Math.sqrt(dx*dx+dy*dy);
-        if (d < 190){
-          parts.push('<line x1="'+nodes[i].x.toFixed(1)+'" y1="'+nodes[i].y.toFixed(1)+
-                     '" x2="'+nodes[j].x.toFixed(1)+'" y2="'+nodes[j].y.toFixed(1)+
-                     '" stroke="#17172e" stroke-opacity="'+(0.16*(1-d/190)).toFixed(3)+'" stroke-width="1"/>');
-        }
-      }
+  function posterior(){
+    const p = 1/PREVIA.s**2 + obs.length/RUIDO**2;
+    const suma = obs.reduce((a,b) => a+b, 0);
+    return {m:(PREVIA.m/PREVIA.s**2 + suma/RUIDO**2)/p, s:Math.sqrt(1/p)};
+  }
+  function acumulada(z){
+    const t = 1/(1 + .2316419*Math.abs(z));
+    const d = .3989423*Math.exp(-z*z/2);
+    const q = d*t*(.3193815 + t*(-.3565638 + t*(1.781478 + t*(-1.821256 + t*1.330274))));
+    return z > 0 ? 1-q : q;
+  }
+  function probabilidad(){
+    const p = posterior();
+    return Math.min(99, Math.max(1, Math.round(100*acumulada((p.m-UMBRAL)/p.s))));
+  }
+  function area(m, s, desde){
+    let d = "M" + desde*10 + " 270";
+    for (let x = desde; x <= 100; x += .5){
+      const y = Math.exp(-.5*((x-m)/s)**2)/(s*2.5066);
+      d += "L" + x*10 + " " + (270 - y*2150).toFixed(1);
     }
-    nodes.forEach(function(n,k){
-      var c = (k % 5 === 0) ? "#a8660d" : "#17172e";
-      var o = (k % 5 === 0) ? .5 : .22;
-      parts.push('<circle cx="'+n.x.toFixed(1)+'" cy="'+n.y.toFixed(1)+'" r="'+n.r.toFixed(1)+
-                 '" fill="'+c+'" fill-opacity="'+o+'"/>');
-    });
-    svg.innerHTML = parts.join("");
-  })();
+    return d + "L1000 270Z";
+  }
+  function dibujar(e){
+    $("curva").setAttribute("d", area(e.m, e.s, 0));
+    $("curva-si").setAttribute("d", area(e.m, e.s, UMBRAL));
+  }
+  function mover(){
+    cancelAnimationFrame(cuadro);
+    const a = {...vista}, b = posterior(), t0 = performance.now();
+    if (quieto){ vista = b; dibujar(b); return; }
+    (function paso(t){
+      const k = Math.min(1, Math.max(0, (t-t0)/450)), f = 1-(1-k)**3;
+      vista = {m:a.m+(b.m-a.m)*f, s:a.s+(b.s-a.s)*f};
+      dibujar(vista);
+      if (k < 1) cuadro = requestAnimationFrame(paso);
+    })(t0);
+  }
+  function semanas(n){ return n === 1 ? "1 semana" : n + " semanas"; }
+  function terminado(fin){
+    ["observar","si","no"].forEach(id => $(id).hidden = fin);
+    $("otra").hidden = !fin;
+    $("real").hidden = !fin;
+  }
+  function nuevo(){
+    do { real = Math.round(normal(PREVIA.m, PREVIA.s)); }
+    while (real < 15 || real > 85 || Math.abs(real-UMBRAL) < 3);
+    obs = [];
+    $("datos").replaceChildren();
+    $("observar").disabled = false;
+    terminado(false);
+    $("lectura").textContent = "Sin datos, la probabilidad de que convenga reponer es 50 %.";
+    mover();
+  }
+  $("observar").addEventListener("click", () => {
+    const x = Math.round(Math.min(98, Math.max(2, normal(real, RUIDO))));
+    obs.push(x);
+    const punto = crear("span");
+    punto.className = "dato";
+    punto.style.left = x + "%";
+    $("datos").append(punto);
+    const lleno = obs.length >= MAXIMO;
+    $("observar").disabled = lleno;
+    $("lectura").textContent = "Esa semana vendió " + x + ". Con " + semanas(obs.length) +
+      " de datos, la probabilidad de que convenga es " + probabilidad() + " %." +
+      (lleno ? " Ya no hay más semanas: toca decidir." : "");
+    mover();
+  });
+  function decidir(repone){
+    const acierto = repone === (real > UMBRAL);
+    $("real").style.left = "calc(" + real + "% - 2px)";
+    terminado(true);
+    $("lectura").textContent = (acierto ? "Acertaste. " : "Esta vez no. ") +
+      "La venta real es de " + real + " por semana. Decidiste con " +
+      (obs.length ? semanas(obs.length) + " de datos" : "cero datos") +
+      " y una probabilidad de " + probabilidad() + " %.";
+    $("otra").focus({preventScroll:true});
+  }
+  $("si").addEventListener("click", () => decidir(true));
+  $("no").addEventListener("click", () => decidir(false));
+  $("otra").addEventListener("click", () => {
+    nuevo();
+    $("observar").focus({preventScroll:true});
+  });
+  nuevo();
 })();
 </script>
 </body>
