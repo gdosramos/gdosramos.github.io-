@@ -3,18 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gerardo Dos Ramos | Ciencia de datos para decidir mejor</title>
-<meta name="description" content="Gerardo Dos Ramos. Soluciones de ciencia de datos para empresas, investigación en geometric deep learning y docencia universitaria.">
+<title>Gerardo Dos Ramos | Ciencia de datos y aprendizaje</title>
+<meta name="description" content="Gerardo Dos Ramos. Data Science Manager en XP, candidato a doctor en Ciencia de Datos e investigador en geometric deep learning.">
 <link rel="canonical" href="https://gerardodosramos.com/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2323466e'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='white' text-anchor='middle'%3EGD%3C/text%3E%3C/svg%3E">
 
 <!-- Vista previa al compartir el enlace -->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_CL">
-<meta property="og:title" content="Gerardo Dos Ramos | Ciencia de datos para decidir mejor">
-<meta property="og:description" content="Soluciones de datos para empresas, investigación en geometric deep learning y docencia universitaria.">
+<meta property="og:title" content="Gerardo Dos Ramos | Ciencia de datos y aprendizaje">
+<meta property="og:description" content="Ciencia de datos en la industria, investigación en geometric deep learning y docencia universitaria.">
 <meta property="og:url" content="https://gerardodosramos.com/">
-<meta property="og:image" content="https://gerardodosramos.com/assets/retrato.jpg">
+<meta property="og:image" content="https://gerardodosramos.com/assets/retrato.jpg?v=2">
 <meta name="twitter:card" content="summary">
 
 <!-- Datos para buscadores -->
@@ -24,12 +24,14 @@
   "@type": "Person",
   "name": "Gerardo Dos Ramos",
   "url": "https://gerardodosramos.com/",
-  "image": "https://gerardodosramos.com/assets/retrato.jpg",
+  "image": "https://gerardodosramos.com/assets/retrato.jpg?v=2",
   "jobTitle": "Data Science Manager",
-  "worksFor": {"@type": "Organization", "name": "XP"},
+  "worksFor": {"@type": "Organization", "name": "XP", "url": "https://xp-la.com/"},
   "address": {"@type": "PostalAddress", "addressLocality": "Santiago", "addressCountry": "CL"},
-  "knowsAbout": ["Ciencia de datos", "Geometric deep learning", "Graph neural networks", "Investigación de operaciones"],
+  "knowsAbout": ["Ciencia de datos", "Inteligencia de negocios", "Geometric deep learning", "Graph neural networks", "Neural algorithmic reasoning", "Investigación de operaciones"],
   "sameAs": [
+    "https://orcid.org/0009-0003-5624-6173",
+    "https://github.com/gdosramos",
     "https://www.linkedin.com/in/gerardo2ramos/",
     "https://www.youtube.com/channel/UCqq2qB6TQYHB_TaQrDI-dqQ"
   ]
@@ -73,15 +75,11 @@ body:has(main :target):not(:has(#inicio:target)) .avila{height:clamp(110px,11vw,
   mask-image:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent)}
 
 main{padding-block:56px 96px}
-.presentacion{display:grid;grid-template-columns:1fr 210px;gap:56px;align-items:center}
+.presentacion{display:grid;grid-template-columns:1fr 260px;gap:56px;align-items:center}
 .cargo{font-size:25px;line-height:1.4;margin:0 0 14px}
 .texto{max-width:33em}
-.retrato{position:relative;overflow:hidden;aspect-ratio:1;border-radius:50%;background:var(--linea)}
-/* Encuadre del retrato: width acerca o aleja; left y top lo mueven */
-.retrato img{position:absolute;width:182%;max-width:none;height:auto;left:-38.8%;top:-1.7%}
-.acciones{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;margin:26px 0 0}
-.boton{background:var(--acento);color:#fff;padding:10px 20px;text-decoration:none}
-.boton:hover{background:#19344f}
+.retrato{overflow:hidden;aspect-ratio:4/5;background:var(--linea)}
+.retrato img{display:block;width:100%;height:100%;object-fit:cover}
 .perfiles{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:56px}
 .bloque{margin-top:56px;scroll-margin-top:24px}
 .destacado{background:#eff2f6;padding:32px 36px}
@@ -90,6 +88,7 @@ main{padding-block:56px 96px}
 .fila{display:grid;grid-template-columns:170px 1fr;gap:24px;padding:18px 0;border-top:1px solid var(--linea)}
 .fila:last-child{border-bottom:1px solid var(--linea)}
 .fila p{margin:0}
+.fila p.resumen{margin:10px 0}
 .gris{color:var(--gris);font-size:18px}
 footer{padding-block:24px;border-top:1px solid var(--linea);color:var(--gris);font-size:17px}
 footer .ancho{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 32px}
@@ -101,7 +100,8 @@ section:has(:target){display:block}
 body:not(:has(main :target)) #inicio{display:block}
 body:not(:has(main :target)) .menu a[href="#inicio"],
 body:has(#inicio:target) .menu a[href="#inicio"],
-body:has(#soluciones:target) .menu a[href="#soluciones"],
+body:has(#industria:target) .menu a[href="#industria"],
+body:has(#industria :target) .menu a[href="#industria"],
 body:has(#investigacion:target) .menu a[href="#investigacion"],
 body:has(#investigacion :target) .menu a[href="#investigacion"],
 body:has(#sobre-mi:target) .menu a[href="#sobre-mi"],
@@ -113,7 +113,7 @@ body:has(#contacto:target) .menu a[href="#contacto"]{color:var(--acento);border-
 @media(max-width:700px){
   body{font-size:19px}
   .presentacion{grid-template-columns:1fr;gap:28px}
-  .retrato{width:160px;order:-1}
+  .retrato{width:200px;order:-1}
   .perfiles{grid-template-columns:1fr;gap:36px}
   .destacado{padding:24px}
   .fila{grid-template-columns:1fr;gap:2px}
@@ -126,7 +126,7 @@ body:has(#contacto:target) .menu a[href="#contacto"]{color:var(--acento);border-
   <a href="#inicio">Gerardo Dos Ramos</a>
   <nav class="menu" aria-label="Principal">
     <a href="#inicio">Inicio</a>
-    <a href="#soluciones">Soluciones</a>
+    <a href="#industria">Industria</a>
     <a href="#investigacion">Investigación</a>
     <a href="docencia.html">Docencia</a>
     <a href="#sobre-mi">Sobre mí</a>
@@ -143,21 +143,17 @@ body:has(#contacto:target) .menu a[href="#contacto"]{color:var(--acento);border-
     <div class="presentacion">
       <div>
         <h1 class="filete">Gerardo Dos Ramos</h1>
-        <p class="cargo">Ayudo a las empresas a decidir mejor con datos, e investigo hasta dónde se puede confiar en lo que un modelo aprendió.</p>
-        <p class="gris"><span lang="en">Data Science Manager</span> en XP. Candidato a doctor en Ciencia de Datos, Universidad Adolfo Ibáñez.</p>
-        <p class="acciones">
-          <a class="boton" href="mailto:2ramosmanuel@gmail.com?subject=Conversemos%20sobre%20un%20proyecto">Conversemos sobre tu proyecto</a>
-          <a href="#investigacion">Ver investigación</a>
-        </p>
+        <p class="cargo">Uso datos para mejorar cómo aprenden las personas en las empresas, e investigo cómo aprenden las redes neuronales.</p>
+        <p class="gris"><span lang="en">Data Science Manager</span> en <a href="https://xp-la.com/" target="_blank" rel="noopener">XP</a>. Candidato a doctor en Ciencia de Datos, Universidad Adolfo Ibáñez.</p>
       </div>
-      <div class="retrato"><img src="assets/retrato.jpg" alt="Gerardo Dos Ramos"></div>
+      <div class="retrato"><img src="assets/retrato.jpg?v=2" alt="Gerardo Dos Ramos frente a una pizarra con demostraciones matemáticas"></div>
     </div>
 
     <div class="perfiles">
       <div>
         <p class="etiqueta">Industria</p>
-        <p>Trabajo con empresas líderes en Latinoamérica. Creo soluciones de ciencia de datos e inteligencia de negocios a la medida de cada decisión.</p>
-        <p><a href="#soluciones">Ver soluciones</a></p>
+        <p>En XP lidero ciencia de datos e inteligencia de negocios para grandes proyectos de formación.</p>
+        <p><a href="#industria">Ver experiencia</a></p>
       </div>
       <div>
         <p class="etiqueta">Academia</p>
@@ -170,8 +166,7 @@ body:has(#contacto:target) .menu a[href="#contacto"]{color:var(--acento);border-
       <p class="etiqueta">La pregunta que une mi trabajo</p>
       <h3>¿Lo aprendido funciona fuera de donde se aprendió?</h3>
       <p>En mi tesis se la hago a las redes neuronales: qué pasa cuando enfrentan problemas distintos a los de su entrenamiento.</p>
-      <p>En la empresa se la hago a la formación. Desarrollo una metodología, con ciencia de datos y rigor estadístico, para medir cuánto de lo aprendido se convierte en autonomía y resultados en el trabajo.</p>
-      <p><a href="#contacto">¿Te interesa aplicarla en tu empresa? Conversemos</a></p>
+      <p>En la industria se la hago a la formación: cuánto de lo aprendido se convierte en autonomía y resultados en el trabajo.</p>
     </div>
 
     <div class="bloque">
@@ -201,38 +196,23 @@ body:has(#contacto:target) .menu a[href="#contacto"]{color:var(--acento);border-
     </div>
   </section>
 
-  <!-- ==================== SOLUCIONES ==================== -->
-  <section id="soluciones">
-    <h2 class="filete">Soluciones</h2>
-    <div class="texto">
-      <p>Trabajo codo a codo con cada cliente. Buscamos juntos la mejor decisión posible con base en datos, y creo la solución que hace falta para tomarla.</p>
+  <!-- ==================== INDUSTRIA ==================== -->
+  <section id="industria">
+    <h2 class="filete">Industria</h2>
+    <div class="texto" id="soluciones">
+      <p>Soy <span lang="en">Data Science Manager</span> en <a href="https://xp-la.com/" target="_blank" rel="noopener">XP</a>. Desde 2021 desarrollo ciencia de datos e inteligencia de negocios para grandes proyectos de formación en empresas de retail, banca, farmacia, alimentación y logística.</p>
+      <p>Mi trabajo es que cada equipo sepa qué se está aprendiendo, dónde falta y qué conviene hacer.</p>
     </div>
 
     <div class="bloque">
-      <p class="etiqueta">Qué resuelvo</p>
-      <div class="fila"><p class="gris">Anticipar</p><p>Modelos que pronostican la demanda y ayudan a asignar mejor los recursos.</p></div>
+      <p class="etiqueta">Qué hago</p>
       <div class="fila"><p class="gris">Medir</p><p>Indicadores y estudios estadísticos que muestran qué funciona y qué no.</p></div>
       <div class="fila"><p class="gris">Visualizar</p><p>Inteligencia de negocios que cada equipo entiende y usa para actuar.</p></div>
-      <div class="fila"><p class="gris">Automatizar</p><p>Inteligencia artificial que elimina el trabajo manual y libera tiempo para pensar.</p></div>
+      <div class="fila"><p class="gris">Anticipar</p><p>Modelos que pronostican la demanda y ayudan a asignar mejor los recursos.</p></div>
+      <div class="fila"><p class="gris">Automatizar</p><p>Inteligencia artificial que elimina el trabajo manual.</p></div>
     </div>
 
-    <!-- CASOS: se completa en el paso 2. Al tener los datos, borra esta línea y la de cierre
-    <div class="bloque">
-      <p class="etiqueta">Casos</p>
-      <div class="fila">
-        <p class="gris">SECTOR</p>
-        <div>
-          <p>PROBLEMA Y DECISIÓN QUE HABÍA QUE TOMAR</p>
-          <p class="gris">QUÉ HICE Y QUÉ RESULTADO TUVO</p>
-        </div>
-      </div>
-    </div>
-    -->
-
-    <p class="acciones" style="margin-top:40px">
-      <a class="boton" href="mailto:2ramosmanuel@gmail.com?subject=Conversemos%20sobre%20un%20proyecto">Conversemos sobre tu proyecto</a>
-      <a href="https://www.linkedin.com/in/gerardo2ramos/" target="_blank" rel="noopener">Ver resultados en LinkedIn</a>
-    </p>
+    <p style="margin-top:32px"><a href="https://www.linkedin.com/in/gerardo2ramos/" target="_blank" rel="noopener">Ver proyectos y trayectoria en LinkedIn</a></p>
   </section>
 
   <!-- ==================== INVESTIGACIÓN ==================== -->
@@ -240,6 +220,7 @@ body:has(#contacto:target) .menu a[href="#contacto"]{color:var(--acento);border-
     <h2 class="filete">Investigación</h2>
     <div class="texto">
       <p>Investigo en <em lang="en">geometric deep learning</em>, el aprendizaje profundo sobre datos con estructura, como los grafos. Me interesa saber cuándo lo que aprende un modelo sigue funcionando en problemas que nunca vio.</p>
+      <p><a href="https://orcid.org/0009-0003-5624-6173" target="_blank" rel="noopener">ORCID</a> &nbsp;·&nbsp; <a href="https://github.com/gdosramos" target="_blank" rel="noopener">GitHub</a></p>
     </div>
 
     <div class="bloque">
@@ -249,33 +230,15 @@ body:has(#contacto:target) .menu a[href="#contacto"]{color:var(--acento);border-
       <div class="fila"><p class="gris">Decisión</p><p>Aprendizaje por refuerzo (<em lang="en">reinforcement learning</em>)</p></div>
     </div>
 
-    <div class="bloque" id="tesis">
-      <p class="etiqueta">Tesis doctoral</p>
-      <div class="texto">
-        <p><em lang="en">Characterizing Out-of-Distribution Extrapolation in Graph Neural Network-Based Agents on Combinatorial Problems</em></p>
-        <p>Estudio agentes basados en redes neuronales de grafos que resuelven problemas combinatorios, y caracterizo qué ocurre cuando enfrentan casos distintos a los de su entrenamiento.</p>
-        <p class="gris">Candidato a doctor en Ciencia de Datos, Universidad Adolfo Ibáñez.</p>
-      </div>
-    </div>
-
-    <div class="bloque" id="conferencias">
-      <p class="etiqueta">Conferencias</p>
-      <div class="fila">
-        <p class="gris">11 al 13 de enero de 2027</p>
-        <div>
-          <p><em lang="en">Size Extrapolation in Graph Neural Networks: Limits of a Learned Policy in a Graph Coloring Environment</em></p>
-          <p class="gris"><a href="https://www.chisocnet.org/chisocnet-conference/iii-conference-2027" target="_blank" rel="noopener">III Chilean Social Network Conference (ChiSocNet)</a>, Universidad Mayor, Santiago y en línea</p>
-        </div>
-      </div>
-    </div>
-
     <div class="bloque" id="articulos">
       <p class="etiqueta">Artículos</p>
       <div class="fila">
         <p class="gris">2026</p>
         <div>
           <p><em lang="en">What Do Neural Networks Learn from Distributed Graph Coloring Algorithms?</em></p>
-          <p class="gris">Manuscrito enviado</p>
+          <p class="gris">Gerardo Dos Ramos, Pedro Montealegre y Martín Ríos-Wilson. Manuscrito enviado.</p>
+          <p class="resumen">¿Ejecutar bien un algoritmo significa haber aprendido sus reglas? Entrenamos redes neuronales de grafos para imitar decisiones de siete algoritmos de coloración. Casi siempre completan la tarea, incluso en grafos de mayor tamaño y grado que los del entrenamiento. Sin embargo, dos redes con el mismo éxito pueden seguir reglas muy distintas, y acercarse más a la regla correcta no siempre mejora el resultado.</p>
+          <p><a href="https://github.com/mrioswilson/what-do-nns-learn-coloring" target="_blank" rel="noopener">Código, datos y material suplementario</a></p>
         </div>
       </div>
       <div class="fila">
@@ -286,13 +249,34 @@ body:has(#contacto:target) .menu a[href="#contacto"]{color:var(--acento);border-
         </div>
       </div>
     </div>
+
+    <div class="bloque" id="conferencias">
+      <p class="etiqueta">Conferencias</p>
+      <div class="fila">
+        <p class="gris">11 al 13 de enero de 2027</p>
+        <div>
+          <p><em lang="en">Size Extrapolation in Graph Neural Networks: Limits of a Learned Policy in a Graph Coloring Environment</em></p>
+          <p class="gris"><a href="https://www.chisocnet.org/chisocnet-conference/iii-conference-2027" target="_blank" rel="noopener">III Chilean Social Network Conference (ChiSocNet)</a>, Universidad Mayor, Santiago y en línea</p>
+          <p class="resumen">Qué ocurre cuando una red entrenada para colorear grafos pequeños enfrenta grafos más grandes: dónde se sostiene lo aprendido y dónde falla.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="bloque" id="tesis">
+      <p class="etiqueta">Tesis doctoral</p>
+      <div class="texto">
+        <p><em lang="en">Characterizing Out-of-Distribution Extrapolation in Graph Neural Network-Based Agents on Combinatorial Problems</em></p>
+        <p>Estudio agentes basados en redes neuronales de grafos que resuelven problemas combinatorios, y caracterizo qué ocurre cuando enfrentan casos distintos a los de su entrenamiento.</p>
+        <p class="gris">Candidato a doctor en Ciencia de Datos, Universidad Adolfo Ibáñez.</p>
+      </div>
+    </div>
   </section>
 
   <!-- ==================== SOBRE MÍ ==================== -->
   <section id="sobre-mi">
     <h2 class="filete">Sobre mí</h2>
     <div class="texto">
-      <p>Soy ingeniero industrial. De la investigación de operaciones pasé a la ciencia de datos, siempre con el mismo interés: tomar mejores decisiones. Hoy lo trabajo en la empresa y en la investigación.</p>
+      <p>Soy ingeniero industrial. De la investigación de operaciones pasé a la ciencia de datos, siempre con el mismo interés: tomar mejores decisiones. Hoy lo trabajo en la industria y en la investigación.</p>
     </div>
 
     <div class="bloque" id="experiencia">
@@ -300,8 +284,8 @@ body:has(#contacto:target) .menu a[href="#contacto"]{color:var(--acento);border-
       <div class="fila">
         <p class="gris">2021 a hoy</p>
         <div>
-          <p><span lang="en">Data Science Manager</span>, XP</p>
-          <p class="gris">Soluciones para marcas líderes de retail, consumo masivo, farmacia y food service.</p>
+          <p><span lang="en">Data Science Manager</span>, <a href="https://xp-la.com/" target="_blank" rel="noopener">XP</a></p>
+          <p class="gris">Ciencia de datos e inteligencia de negocios para proyectos de formación.</p>
         </div>
       </div>
       <div class="fila">
@@ -328,13 +312,14 @@ body:has(#contacto:target) .menu a[href="#contacto"]{color:var(--acento);border-
   <section id="contacto">
     <h2 class="filete">Contacto</h2>
     <div class="texto">
-      <p>Escríbeme si quieres resolver un problema con datos, colaborar en investigación o invitarme a una charla o clase.</p>
+      <p>Escríbeme sobre investigación, docencia, charlas o conferencias. Para proyectos de empresas, el canal es <a href="https://xp-la.com/" target="_blank" rel="noopener">XP</a>.</p>
     </div>
     <div class="bloque">
       <div class="fila"><p class="gris">Correo</p><p><a href="mailto:2ramosmanuel@gmail.com">2ramosmanuel@gmail.com</a></p></div>
       <div class="fila"><p class="gris">LinkedIn</p><p><a href="https://www.linkedin.com/in/gerardo2ramos/" target="_blank" rel="noopener">gerardo2ramos</a></p></div>
+      <div class="fila"><p class="gris">ORCID</p><p><a href="https://orcid.org/0009-0003-5624-6173" target="_blank" rel="noopener">0009-0003-5624-6173</a></p></div>
+      <div class="fila"><p class="gris">GitHub</p><p><a href="https://github.com/gdosramos" target="_blank" rel="noopener">gdosramos</a></p></div>
       <div class="fila"><p class="gris">YouTube</p><p><a href="https://www.youtube.com/channel/UCqq2qB6TQYHB_TaQrDI-dqQ" target="_blank" rel="noopener">Canal de video-clases</a></p></div>
-      <div class="fila"><p class="gris">Ciudad</p><p>Santiago, Chile</p></div>
     </div>
   </section>
 
@@ -343,9 +328,7 @@ body:has(#contacto:target) .menu a[href="#contacto"]{color:var(--acento);border-
 <footer><div class="ancho">
   <span>Santiago, Chile</span>
   <a href="mailto:2ramosmanuel@gmail.com">2ramosmanuel@gmail.com</a>
-  <!-- Crédito de la foto: complétalo y borra esta línea y la de cierre
-  <span>Foto: AUTOR, LICENCIA</span>
-  -->
+  <span>Foto de portada: Gerardo Dos Ramos, uso libre</span>
 </div></footer>
 
 </body>
