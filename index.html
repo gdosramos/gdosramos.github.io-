@@ -47,10 +47,9 @@ body{margin:0;background:#fff;color:var(--tinta);
 .ancho{width:min(960px,100% - 48px);margin-inline:auto}
 a{color:var(--acento);text-underline-offset:3px;text-decoration-thickness:1px}
 a:focus-visible{outline:2px solid var(--acento);outline-offset:4px}
-h1,h2,h3{font-weight:400;line-height:1.12;margin:0}
+h1,h2{font-weight:400;line-height:1.12;margin:0}
 h1{font-size:clamp(40px,6.4vw,64px);letter-spacing:-.01em}
 h2{font-size:34px}
-h3{font-size:30px;line-height:1.2;margin-bottom:12px}
 p{margin:0 0 14px}
 .etiqueta{font:400 14px/1.4 "Libertinus Sans","Gill Sans",sans-serif;letter-spacing:.16em;
   text-transform:uppercase;color:var(--acento);margin-bottom:16px}
@@ -82,12 +81,9 @@ main{padding-block:56px 96px}
 .retrato img{display:block;width:100%;height:100%;object-fit:cover}
 .perfiles{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:56px}
 .bloque{margin-top:56px;scroll-margin-top:24px}
-.destacado{background:#eff2f6;padding:32px 36px}
-.destacado p{max-width:36em}
-.destacado p:last-child{margin-bottom:0}
 .fila{display:grid;grid-template-columns:170px 1fr;gap:24px;padding:18px 0;border-top:1px solid var(--linea)}
 .fila:last-child{border-bottom:1px solid var(--linea)}
-.fila p{margin:0}
+.fila p{margin:0;overflow-wrap:anywhere}
 .fila p.resumen{margin:10px 0}
 .gris{color:var(--gris);font-size:18px}
 footer{padding-block:24px;border-top:1px solid var(--linea);color:var(--gris);font-size:17px}
@@ -115,7 +111,6 @@ body:has(#contacto:target) .menu a[href="#contacto"]{color:var(--acento);border-
   .presentacion{grid-template-columns:1fr;gap:28px}
   .retrato{width:200px;order:-1}
   .perfiles{grid-template-columns:1fr;gap:36px}
-  .destacado{padding:24px}
   .fila{grid-template-columns:1fr;gap:2px}
 }
 </style>
@@ -143,7 +138,7 @@ body:has(#contacto:target) .menu a[href="#contacto"]{color:var(--acento);border-
     <div class="presentacion">
       <div>
         <h1 class="filete">Gerardo Dos Ramos</h1>
-        <p class="cargo">Uso datos para mejorar cómo aprenden las personas en las empresas, e investigo cómo aprenden las redes neuronales.</p>
+        <p class="cargo">Uso datos para mejorar cómo aprenden las personas en las empresas.</p>
         <p class="gris"><span lang="en">Data Science Manager</span> en <a href="https://xp-la.com/" target="_blank" rel="noopener">XP</a>. Candidato a doctor en Ciencia de Datos, Universidad Adolfo Ibáñez.</p>
       </div>
       <div class="retrato"><img src="assets/retrato.jpg?v=2" alt="Gerardo Dos Ramos frente a una pizarra con demostraciones matemáticas"></div>
@@ -162,37 +157,11 @@ body:has(#contacto:target) .menu a[href="#contacto"]{color:var(--acento);border-
       </div>
     </div>
 
-    <div class="bloque destacado">
-      <p class="etiqueta">La pregunta que une mi trabajo</p>
-      <h3>¿Lo aprendido funciona fuera de donde se aprendió?</h3>
-      <p>En mi tesis se la hago a las redes neuronales: qué pasa cuando enfrentan problemas distintos a los de su entrenamiento.</p>
-      <p>En la industria se la hago a la formación: cuánto de lo aprendido se convierte en autonomía y resultados en el trabajo.</p>
-    </div>
-
     <div class="bloque">
-      <p class="etiqueta">Reciente</p>
-      <div class="fila">
-        <p class="gris">Enero de 2027</p>
-        <div>
-          <p><a href="#conferencias"><em lang="en">Size Extrapolation in Graph Neural Networks</em></a></p>
-          <p class="gris">Conferencia, ChiSocNet, Santiago</p>
-        </div>
-      </div>
-      <div class="fila">
-        <p class="gris">2026</p>
-        <div>
-          <p><a href="#articulos"><em lang="en">What Do Neural Networks Learn from Distributed Graph Coloring Algorithms?</em></a></p>
-          <p class="gris">Manuscrito enviado</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="bloque">
-      <p class="etiqueta">Docencia</p>
-      <p class="texto">Material de 14 asignaturas de pregrado y postgrado: clases, problemarios y códigos en Python y MATLAB. Además, dos libros de mi autoría:</p>
-      <div class="fila"><p class="gris">Libro</p><p><a href="https://drive.google.com/open?id=1G-RdkOTg1QB3qBJrxbhMvqrELCIp0v6_" target="_blank" rel="noopener">Cálculo Vectorial STEP by STEP</a></p></div>
-      <div class="fila"><p class="gris">Libro</p><p><a href="https://drive.google.com/open?id=1bAdDrIF-xo7Se7odYu228C8YXFwfGuzI" target="_blank" rel="noopener">Ecuaciones Diferenciales STEP by STEP</a></p></div>
-      <p style="margin-top:20px"><a href="docencia.html">Ver todas las asignaturas</a></p>
+      <p class="etiqueta">Contacto</p>
+      <div class="fila"><p class="gris">Correo XP</p><p><a href="mailto:gerardo@xp-la.com">gerardo@xp-la.com</a></p></div>
+      <div class="fila"><p class="gris">Correo personal</p><p><a href="mailto:2ramosmanuel@gmail.com">2ramosmanuel@gmail.com</a></p></div>
+      <div class="fila"><p class="gris">LinkedIn</p><p><a href="https://www.linkedin.com/in/gerardo2ramos/" target="_blank" rel="noopener">gerardo2ramos</a></p></div>
     </div>
   </section>
 
@@ -200,8 +169,8 @@ body:has(#contacto:target) .menu a[href="#contacto"]{color:var(--acento);border-
   <section id="industria">
     <h2 class="filete">Industria</h2>
     <div class="texto" id="soluciones">
-      <p>Soy <span lang="en">Data Science Manager</span> en <a href="https://xp-la.com/" target="_blank" rel="noopener">XP</a>. Desde 2021 desarrollo ciencia de datos e inteligencia de negocios para grandes proyectos de formación en empresas de retail, banca, farmacia, alimentación y logística.</p>
-      <p>Mi trabajo es que cada equipo sepa qué se está aprendiendo, dónde falta y qué conviene hacer.</p>
+      <p>Soy <span lang="en">Data Science Manager</span> en <a href="https://xp-la.com/" target="_blank" rel="noopener">XP</a>, OTEC chilena especializada en <span lang="en">onboarding</span> que entrena a más de 10.000 colaboradores al año.</p>
+      <p>Desde 2021 desarrollo ciencia de datos e inteligencia de negocios para grandes proyectos de formación en empresas de retail, banca, farmacia, alimentación y logística. Mi trabajo es que cada equipo sepa qué se está aprendiendo, dónde falta y qué conviene hacer.</p>
     </div>
 
     <div class="bloque">
@@ -312,10 +281,11 @@ body:has(#contacto:target) .menu a[href="#contacto"]{color:var(--acento);border-
   <section id="contacto">
     <h2 class="filete">Contacto</h2>
     <div class="texto">
-      <p>Escríbeme sobre investigación, docencia, charlas o conferencias. Para proyectos de empresas, el canal es <a href="https://xp-la.com/" target="_blank" rel="noopener">XP</a>.</p>
+      <p>Para investigación, docencia, charlas o conferencias, escríbeme a mi correo personal. Para proyectos de empresas, a mi correo de <a href="https://xp-la.com/" target="_blank" rel="noopener">XP</a>.</p>
     </div>
     <div class="bloque">
-      <div class="fila"><p class="gris">Correo</p><p><a href="mailto:2ramosmanuel@gmail.com">2ramosmanuel@gmail.com</a></p></div>
+      <div class="fila"><p class="gris">Correo XP</p><p><a href="mailto:gerardo@xp-la.com">gerardo@xp-la.com</a></p></div>
+      <div class="fila"><p class="gris">Correo personal</p><p><a href="mailto:2ramosmanuel@gmail.com">2ramosmanuel@gmail.com</a></p></div>
       <div class="fila"><p class="gris">LinkedIn</p><p><a href="https://www.linkedin.com/in/gerardo2ramos/" target="_blank" rel="noopener">gerardo2ramos</a></p></div>
       <div class="fila"><p class="gris">ORCID</p><p><a href="https://orcid.org/0009-0003-5624-6173" target="_blank" rel="noopener">0009-0003-5624-6173</a></p></div>
       <div class="fila"><p class="gris">GitHub</p><p><a href="https://github.com/gdosramos" target="_blank" rel="noopener">gdosramos</a></p></div>
@@ -327,7 +297,6 @@ body:has(#contacto:target) .menu a[href="#contacto"]{color:var(--acento);border-
 
 <footer><div class="ancho">
   <span>Santiago, Chile</span>
-  <a href="mailto:2ramosmanuel@gmail.com">2ramosmanuel@gmail.com</a>
   <span>Foto de portada: Gerardo Dos Ramos, uso libre</span>
 </div></footer>
 
